@@ -1,3 +1,4 @@
+
 package stgen;
 
 import java.io.File;
@@ -21,13 +22,13 @@ public interface sensors {
 
 
 
-//Network Traffic Sensor
+/*Network Traffic Sensor
 class NetworkTrafficSensor implements sensors {
     private Random rand = new Random();
 
     @Override
     public String readData() {
-        int packetCount = rand.nextInt(150) + 50;          
+        int packetCount = rand.nextInt(150) + 50;
         int uploadKbps = rand.nextInt(51) + 50;
         int downloadKbps = rand.nextInt(151) + 100;
         int packetLossPct = rand.nextInt(3);
@@ -39,6 +40,97 @@ class NetworkTrafficSensor implements sensors {
         return String.format("pkt=%d;up=%dkbps;down=%dkbps;loss=%d%%;lat=%dms;ip=%s;proto=%s;port=%d",
                 packetCount, uploadKbps, downloadKbps, packetLossPct, latencyMs, remoteIp, protocol, port);
     }
+}*/
+
+//Network Traffic Sensor (with anomalies)
+class NetworkTrafficSensor implements sensors {
+    private Random rand = new Random();
+
+    @Override
+    public String readData() {
+
+        // --- 1. CHOOSE NORMAL OR ANOMALY ---
+        String anomaly = pickAnomaly();
+
+        int packetCount, uploadKbps, downloadKbps, packetLossPct, latencyMs;
+        String remoteIp, protocol;
+        int port = 8080;
+
+        if (anomaly.equals("NONE")) {
+            // --- NORMAL ---
+            packetCount = rand.nextInt(150) + 50;
+            uploadKbps = rand.nextInt(51) + 50;
+            downloadKbps = rand.nextInt(151) + 100;
+            packetLossPct = rand.nextInt(3);
+            latencyMs = rand.nextInt(60) + 40;
+            remoteIp = "192.168.0.10";
+            protocol = rand.nextBoolean() ? "MQTT" : "HTTP";
+        }
+        else {
+            // --- ANOMALIES ---
+            switch (anomaly) {
+
+                case "DDOS":
+                    packetCount = 2000 + rand.nextInt(3000);
+                    uploadKbps = 2000 + rand.nextInt(4000);
+                    downloadKbps = 3000 + rand.nextInt(4000);
+                    packetLossPct = 20 + rand.nextInt(30);
+                    latencyMs = 300 + rand.nextInt(500);
+                    remoteIp = "10.0." + rand.nextInt(255) + "." + rand.nextInt(255);
+                    protocol = "RAW";
+                    break;
+
+                case "MITM":
+                    packetCount = rand.nextInt(150) + 50;
+                    uploadKbps = rand.nextInt(100) + 50;
+                    downloadKbps = rand.nextInt(200) + 100;
+                    packetLossPct = 5 + rand.nextInt(5);
+                    latencyMs = 200 + rand.nextInt(100);
+                    protocol = "UNKNOWN";
+                    remoteIp = "203.0.113." + rand.nextInt(255);
+                    break;
+
+                case "EXFIL":
+                    packetCount = rand.nextInt(150) + 100;
+                    uploadKbps = 2000 + rand.nextInt(3000);   // UNUSUAL UPLOAD
+                    downloadKbps = rand.nextInt(50) + 20;
+                    packetLossPct = rand.nextInt(2);
+                    latencyMs = rand.nextInt(40) + 40;
+                    protocol = "HTTPS";
+                    remoteIp = "172.33." + rand.nextInt(255) + "." + rand.nextInt(255);
+                    break;
+
+                default:
+                    // FALLBACK NORMAL
+                    packetCount = rand.nextInt(150) + 50;
+                    uploadKbps = rand.nextInt(51) + 50;
+                    downloadKbps = rand.nextInt(151) + 100;
+                    packetLossPct = rand.nextInt(2);
+                    latencyMs = rand.nextInt(60) + 40;
+                    protocol = "HTTP";
+                    remoteIp = "192.168.0.10";
+            }
+        }
+
+        return String.format(
+                "anomaly=%s;\tpkt=%d;\tup=%d;\tdown=%d;\tloss=%d;\tlat=%d;\tip=%s;\tproto=%s;\tport=%d",
+                anomaly, packetCount, uploadKbps, downloadKbps, packetLossPct,
+                latencyMs, remoteIp, protocol, port
+        );
+    }
+
+    // Select anomaly based on your probability distribution
+    private String pickAnomaly() {
+        int x = rand.nextInt(100) + 1;
+
+        if (x <= 50) return "NONE";
+        if (x <= 62) return "DDOS";
+        if (x <= 74) return "BRUTE";  // will be ignored here (handled in auth sensor)
+        if (x <= 84) return "MITM";
+        if (x <= 92) return "EXFIL";
+        if (x <= 97) return "SPOOF";
+        return "REPLAY";
+    }
 }
 
 
@@ -47,8 +139,7 @@ class NetworkTrafficSensor implements sensors {
 
 
 
-
-//Authentication / ID Sensor
+/*Authentication / ID Sensor
 class AuthenticationSensor implements sensors {
     private Random rand = new Random();
     private String[] users = {"admin", "guest", "analyst", "operator"};
@@ -66,8 +157,75 @@ class AuthenticationSensor implements sensors {
         return String.format("user=%s;success=%b;method=%s;src=%s;attempts=%d;session=%ds",
                 user, success, method, sourceIp, attemptCount, sessionDuration);
     }
-}
+}*/
 
+
+
+//Authentication / ID Sensor (with anomalies)
+class AuthenticationSensor implements sensors {
+    private Random rand = new Random();
+    private String[] users = {"admin", "guest", "analyst", "operator"};
+
+    @Override
+    public String readData() {
+
+        String user = users[rand.nextInt(users.length)];
+        String method = rand.nextBoolean() ? "TOKEN" : "PASSWORD";
+        String sourceIp = "192.168.1." + (rand.nextInt(40) + 10);
+
+        String anomaly = pickAnomaly();
+
+        boolean success;
+        int attemptCount;
+        long sessionDuration;
+
+        switch (anomaly) {
+
+            case "BRUTE":
+                success = false;
+                attemptCount = rand.nextInt(20) + 10;
+                sessionDuration = 0;
+                break;
+
+            case "SPOOF":
+                success = rand.nextBoolean();
+                attemptCount = rand.nextInt(3) + 1;
+                sessionDuration = rand.nextInt(200) + 10;
+                sourceIp = "FAKE-" + (100 + rand.nextInt(900));
+                user = "spoofedUser";
+                break;
+
+            case "REPLAY":
+                success = true;
+                attemptCount = 1;
+                sessionDuration = -1;
+                method = "OLD_TOKEN";
+                break;
+
+            default: // NORMAL
+                success = rand.nextInt(10) > 2;
+                attemptCount = rand.nextInt(3) + 1;
+                sessionDuration = rand.nextInt(600) + 20;
+        }
+
+        return String.format(
+                "anomaly=%s;  user=%s;  success=%b;  method=%s;  src=%s;  attempts=%d;  session=%ds",
+                anomaly, user, success, method, sourceIp, attemptCount, sessionDuration
+        );
+    }
+
+    private String pickAnomaly() {
+        int x = rand.nextInt(100) + 1;
+
+        if (x <= 50) return "NONE";
+        if (x <= 62) return "DDOS";
+        if (x <= 74) return "BRUTE";
+        if (x <= 84) return "MITM";
+        if (x <= 92) return "EXFIL";
+        if (x <= 97) return "SPOOF";
+        return "REPLAY";
+    }
+}
 
 
 
@@ -172,3 +330,4 @@ class SensorRunner implements Runnable {
         }
     }
 }
+//sensors.java
