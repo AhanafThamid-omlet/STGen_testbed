@@ -22,7 +22,7 @@ public interface sensors {
 
 
 
-/*Network Traffic Sensor
+/*Network Traffic Sensor(basic sensor)
 class NetworkTrafficSensor implements sensors {
     private Random rand = new Random();
 
@@ -139,7 +139,7 @@ class NetworkTrafficSensor implements sensors {
 
 
 
-/*Authentication / ID Sensor
+/*Authentication / ID Sensor(basic sensor)
 class AuthenticationSensor implements sensors {
     private Random rand = new Random();
     private String[] users = {"admin", "guest", "analyst", "operator"};
@@ -164,6 +164,7 @@ class AuthenticationSensor implements sensors {
 //Authentication / ID Sensor (with anomalies)
 class AuthenticationSensor implements sensors {
     private Random rand = new Random();
+
     private String[] users = {"admin", "guest", "analyst", "operator"};
 
     @Override
@@ -330,4 +331,3 @@ class SensorRunner implements Runnable {
         }
     }
 }
-//sensors.java
