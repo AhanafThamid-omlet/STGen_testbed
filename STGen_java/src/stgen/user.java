@@ -1,3 +1,4 @@
+
 package stgen;
 
 import java.io.File;
@@ -53,7 +54,7 @@ public class user implements Runnable {
         String payload = String.format("%s;success=%b;src=%s", event, success,
                 "192.168.1." + (rnd.nextInt(50) + 10));
         // message format: USER,username,seq,timestamp,payload
-        return String.format("USER,%s,%d,%d,%s", username, s, ts, payload);
+        return String.format("USER, %s, %d, %d, %s", username, s, ts, payload);
     }
 
     @Override
@@ -88,3 +89,4 @@ public class user implements Runnable {
         System.out.println("[user] stopped: " + username);
     }
 }
+//user.java
