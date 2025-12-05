@@ -3,128 +3,204 @@ package stgen;
 import java.io.*;
 import java.net.Socket;
 import java.time.Instant;
-import java.util.Random;
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.BlockingQueue;
+import java.util.concurrent.LinkedBlockingQueue;
 
+/**
+ * STGen-Style Subscriber Client
+ * Subscribes to sensor topics and receives real-time data streams
+ * Similar to STGen's ./STGen_Client command
+ */
 public class user implements Runnable {
-    private final String username;
+    private final String clientId;
     private final String serverHost;
     private final int serverPort;
-    private final int intervalMs;
+    private final List<String> subscribedTopics;
     private volatile boolean running = true;
-    private final AtomicInteger seq;
-    private final Random rnd = new Random();
 
-    public user(String username, String serverHost, int serverPort, int intervalMs) {
-        this.username = username;
+    private Socket socket;
+    private PrintWriter out;
+    private BufferedReader in;
+
+    private final BlockingQueue<String> messageQueue = new LinkedBlockingQueue<>();
+    private final String logFileName;
+
+    /**
+     * Create a subscriber client
+     * @param clientId Unique client identifier (e.g., "client1")
+     * @param serverHost Server hostname
+     * @param serverPort Server port
+     * @param topics List of topics to subscribe to (e.g., ["network_sensor_1", "auth_sensor_1"])
+     */
+    public user(String clientId, String serverHost, int serverPort, List<String> topics) {
+        this.clientId = clientId;
         this.serverHost = serverHost;
         this.serverPort = serverPort;
-        this.intervalMs = intervalMs;
-
-        // Initialize sequence from last logged value
-        this.seq = new AtomicInteger(getLastSequenceNumber());
+        this.subscribedTopics = new ArrayList<>(topics);
+        this.logFileName = clientId + "_sensor_log.log";
     }
 
     public void stop() {
         running = false;
-    }
-
-    /**
-     * Reads the last sequence number from the log file
-     * Returns 0 if file doesn't exist or is empty
-     */
-    private int getLastSequenceNumber() {
-        File logFile = new File("user_log", username + ".log");
-
-        if (!logFile.exists() || logFile.length() == 0) {
-            return 0;
-        }
-
-        try (BufferedReader reader = new BufferedReader(new FileReader(logFile))) {
-            String lastLine = null;
-            String currentLine;
-
-            // Read to the last line
-            while ((currentLine = reader.readLine()) != null) {
-                if (!currentLine.trim().isEmpty()) {
-                    lastLine = currentLine;
-                }
-            }
-
-            if (lastLine != null) {
-                // Parse: timestamp\tUSER,username,seq,timestamp,payload
-                String[] parts = lastLine.split("\t", 2);
-                if (parts.length >= 2) {
-                    // Parse the message part: USER,username,seq,timestamp,payload
-                    String[] msgParts = parts[1].split(",", 5);
-                    if (msgParts.length >= 3) {
-                        int lastSeq = Integer.parseInt(msgParts[2].trim());
-                        System.out.println("[user] " + username + " resuming from seq=" + lastSeq);
-                        return lastSeq;
-                    }
-                }
-            }
-        } catch (Exception e) {
-            System.err.println("[user] Could not read last seq for " + username + ": " + e.getMessage());
-        }
-
-        return 0;
-    }
-
-    private void logLocal(String line) {
-        File d = new File("user_log");
-        if (!d.exists()) d.mkdirs();
-
-        // Use try-with-resources to ensure proper closure
-        try (FileWriter fw = new FileWriter(new File(d, username + ".log"), true)) {
-            fw.write(line + System.lineSeparator());
-        } catch (Exception e) {
-            System.err.println("[user] Log error: " + e.getMessage());
-        }
-    }
-
-    private String makeUserEvent() {
-        int s = seq.incrementAndGet();
-        long ts = Instant.now().toEpochMilli();
-
-        String[] events = {"LOGIN", "LOGOUT", "REQUEST_DASHBOARD", "REQUEST_PROFILE", "DOWNLOAD", "UPLOAD"};
-        String event = events[rnd.nextInt(events.length)];
-        boolean success = rnd.nextInt(10) > 1; // 80% success
-
-        String payload = String.format("%s;success=%b;src=%s", event, success,
-                "192.168.1." + (rnd.nextInt(50) + 10));
-
-        // Format: USER,username,seq,timestamp,payload (no spaces after commas)
-        return String.format("USER,%s,%d,%d,%s", username, s, ts, payload);
+        disconnect();
     }
 
     @Override
     public void run() {
-        System.out.println("[user] started: " + username);
+        System.out.println("[SubscriberClient] " + clientId + " starting...");
 
-        while (running) {
+        // Connect and subscribe
+        if (!connect()) {
+            System.err.println("[SubscriberClient] " + clientId + " failed to connect");
+            return;
+        }
+
+        // Subscribe to all topics
+        for (String topic : subscribedTopics) {
+            subscribe(topic);
+        }
+
+        // Start message logger thread
+        Thread loggerThread = new Thread(this::processMessages);
+        loggerThread.start();
+
+        // Receive messages
+        try {
+            String message;
+            while (running && (message = in.readLine()) != null) {
+                messageQueue.offer(message);
+            }
+        } catch (IOException e) {
+            if (running) {
+                System.err.println("[SubscriberClient] " + clientId + " connection error: " + e.getMessage());
+            }
+        } finally {
+            running = false;
+            disconnect();
             try {
-                String msg = makeUserEvent();
-
-                // Local log
-                logLocal(String.format("%d\t%s", Instant.now().toEpochMilli(), msg));
-
-                // Send to server with proper resource management
-                try (Socket socket = new Socket(serverHost, serverPort);
-                     PrintWriter out = new PrintWriter(socket.getOutputStream(), true)) {
-                    out.println(msg);
-                } catch (Exception e) {
-                    System.err.println("[user] Send failed: " + e.getMessage());
-                }
-
-                Thread.sleep(intervalMs);
-            } catch (InterruptedException ie) {
-                break;
-            } catch (Exception e) {
-                System.err.println("[user] Error: " + e.getMessage());
+                loggerThread.join(2000);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
             }
         }
 
-        System.out.println("[user] stopped: " + username);
+        System.out.println("[SubscriberClient] " + clientId + " stopped");
+    }
+
+    private boolean connect() {
+        try {
+            socket = new Socket(serverHost, serverPort);
+            out = new PrintWriter(socket.getOutputStream(), true);
+            in = new BufferedReader(new InputStreamReader(socket.getInputStream()));
+            System.out.println("[SubscriberClient] " + clientId + " connected to " + serverHost + ":" + serverPort);
+            return true;
+        } catch (IOException e) {
+            System.err.println("[SubscriberClient] " + clientId + " connection failed: " + e.getMessage());
+            return false;
+        }
+    }
+
+    private void disconnect() {
+        try {
+            if (out != null) out.close();
+            if (in != null) in.close();
+            if (socket != null) socket.close();
+        } catch (IOException e) {
+            // Ignore
+        }
+    }
+
+    /**
+     * Subscribe to a sensor topic
+     */
+    private void subscribe(String topic) {
+        if (out != null) {
+            // Protocol: SUB|topic
+            out.println("SUB|" + topic);
+            System.out.println("[SubscriberClient] " + clientId + " subscribed to: " + topic);
+        }
+    }
+
+    /**
+     * Process incoming messages and log them
+     */
+    private void processMessages() {
+        File dir = new File("client_logs");
+        if (!dir.exists()) dir.mkdirs();
+
+        try (FileWriter fw = new FileWriter(new File(dir, logFileName), true);
+             BufferedWriter bw = new BufferedWriter(fw)) {
+
+            while (running || !messageQueue.isEmpty()) {
+                try {
+                    String message = messageQueue.poll(100, java.util.concurrent.TimeUnit.MILLISECONDS);
+                    if (message != null) {
+                        long receiveTime = Instant.now().toEpochMilli();
+
+                        // Parse message and log
+                        String logEntry = formatLogEntry(receiveTime, message);
+                        if (logEntry != null) {
+                            bw.write(logEntry);
+                            bw.newLine();
+                            bw.flush();
+
+                            // Console output (optional)
+                            System.out.println("[SubscriberClient] " + clientId + " received: " +
+                                    message.substring(0, Math.min(80, message.length())) + "...");
+                        }
+                    }
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    break;
+                }
+            }
+        } catch (IOException e) {
+            System.err.println("[SubscriberClient] " + clientId + " logging error: " + e.getMessage());
+        }
+    }
+
+    /**
+     * Format log entry similar to STGen's client log format
+     */
+    protected String formatLogEntry(long receiveTime, String message) {
+        // Format: receiveTimestamp \t message
+        return String.format("%d\t%s", receiveTime, message);
+    }
+
+    /**
+     * Get statistics about received messages
+     */
+    public ClientStats getStats() {
+        File logFile = new File("client_logs", logFileName);
+        ClientStats stats = new ClientStats();
+        stats.clientId = clientId;
+        stats.messagesReceived = 0;
+
+        if (logFile.exists()) {
+            try (BufferedReader reader = new BufferedReader(new FileReader(logFile))) {
+                while (reader.readLine() != null) {
+                    stats.messagesReceived++;
+                }
+            } catch (IOException e) {
+                // Ignore
+            }
+        }
+
+        return stats;
+    }
+}
+
+/**
+ * Statistics for a subscriber client
+ */
+class ClientStats {
+    String clientId;
+    int messagesReceived;
+
+    @Override
+    public String toString() {
+        return String.format("Client: %s, Messages Received: %d", clientId, messagesReceived);
     }
 }
