@@ -41,3 +41,89 @@
 1764955991480	41	anomaly=NONE;	pkt=162;	up=81;	down=156;	loss=0;	lat=87;	ip=192.168.0.10;	proto=HTTP;	port=8080
 1764955991991	42	anomaly=DDOS;	pkt=3739;	up=3282;	down=3502;	loss=46;	lat=720;	ip=10.0.51.40;	proto=RAW;	port=8080
 1764955992498	43	anomaly=MITM;	pkt=61;	up=134;	down=246;	loss=7;	lat=256;	ip=203.0.113.117;	proto=UNKNOWN;	port=8080
+1765027422223	44	anomaly=MITM;	pkt=160;	up=156;	down=753;	loss=9;	lat=317;	ip=203.0.113.200;	proto=TCP;	port=8443
+1765027422753	45	anomaly=EXFIL;	pkt=239;	up=19095;	down=95;	loss=1;	lat=104;	ip=185.220.101.1;	proto=HTTPS;	port=3389
+1765027423256	46	anomaly=NONE;	pkt=228;	up=239;	down=1162;	loss=2;	lat=12;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765027423771	47	anomaly=MITM;	pkt=437;	up=419;	down=431;	loss=8;	lat=167;	ip=203.0.113.125;	proto=TCP;	port=8080
+1765027424287	48	anomaly=MITM;	pkt=219;	up=519;	down=525;	loss=7;	lat=123;	ip=203.0.113.82;	proto=TCP;	port=8443
+1765027424799	49	anomaly=MITM;	pkt=323;	up=480;	down=591;	loss=8;	lat=200;	ip=203.0.113.91;	proto=TCP;	port=443
+1765027425312	50	anomaly=NONE;	pkt=165;	up=454;	down=270;	loss=1;	lat=19;	ip=8.8.8.8;	proto=UDP;	port=123
+1765027425815	51	anomaly=EXFIL;	pkt=3463;	up=14884;	down=261;	loss=0;	lat=133;	ip=172.217.14.206;	proto=HTTPS;	port=21
+1765027426330	52	anomaly=EXFIL;	pkt=2122;	up=13874;	down=189;	loss=1;	lat=42;	ip=54.239.28.85;	proto=HTTPS;	port=443
+1765027426832	53	anomaly=NONE;	pkt=139;	up=74;	down=540;	loss=1;	lat=72;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765027427346	54	anomaly=NONE;	pkt=127;	up=171;	down=1158;	loss=2;	lat=41;	ip=8.8.8.8;	proto=TCP;	port=22
+1765027427860	55	anomaly=DDOS;	pkt=2854;	up=10104;	down=8428;	loss=57;	lat=1729;	ip=55.216.19.193;	proto=TCP-SYN;	port=80
+1765027428366	56	anomaly=EXFIL;	pkt=1547;	up=11201;	down=206;	loss=2;	lat=69;	ip=185.220.101.1;	proto=HTTPS;	port=443
+1765027428886	57	anomaly=NONE;	pkt=260;	up=66;	down=1510;	loss=0;	lat=84;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765027429401	58	anomaly=NONE;	pkt=147;	up=40;	down=295;	loss=2;	lat=78;	ip=8.8.8.8;	proto=TCP;	port=110
+1765027429908	59	anomaly=NONE;	pkt=244;	up=33;	down=206;	loss=2;	lat=20;	ip=8.8.8.8;	proto=TCP;	port=21
+1765027430415	60	anomaly=NONE;	pkt=168;	up=192;	down=714;	loss=1;	lat=99;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765027430917	61	anomaly=NONE;	pkt=287;	up=367;	down=309;	loss=1;	lat=51;	ip=8.8.8.8;	proto=UDP;	port=161
+1765027431430	62	anomaly=DDOS;	pkt=46102;	up=41818;	down=52127;	loss=16;	lat=989;	ip=10.230.56.2;	proto=TCP-SYN;	port=443
+1765027431944	63	anomaly=NONE;	pkt=80;	up=21;	down=976;	loss=0;	lat=98;	ip=192.168.54.108;	proto=TCP;	port=443
+1765027432455	64	anomaly=NONE;	pkt=292;	up=228;	down=249;	loss=1;	lat=76;	ip=192.168.249.153;	proto=UDP;	port=5683
+1765027432957	65	anomaly=MITM;	pkt=67;	up=205;	down=283;	loss=3;	lat=365;	ip=203.0.113.160;	proto=TCP;	port=8080
+1765027433486	66	anomaly=NONE;	pkt=27;	up=67;	down=1182;	loss=2;	lat=43;	ip=192.168.79.153;	proto=TCP;	port=80
+1765027433989	67	anomaly=EXFIL;	pkt=3234;	up=4984;	down=228;	loss=2;	lat=102;	ip=54.239.28.85;	proto=HTTPS;	port=8443
+1765027434502	68	anomaly=NONE;	pkt=125;	up=458;	down=640;	loss=0;	lat=83;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765027435005	69	anomaly=NONE;	pkt=185;	up=205;	down=1313;	loss=2;	lat=60;	ip=192.168.69.181;	proto=UDP;	port=161
+1765027435520	70	anomaly=NONE;	pkt=91;	up=292;	down=1848;	loss=2;	lat=15;	ip=192.168.193.178;	proto=UDP;	port=123
+1765027436024	71	anomaly=NONE;	pkt=182;	up=204;	down=365;	loss=1;	lat=35;	ip=192.168.206.85;	proto=UDP;	port=53
+1765027436545	72	anomaly=NONE;	pkt=37;	up=49;	down=1219;	loss=2;	lat=69;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765027437049	73	anomaly=NONE;	pkt=285;	up=105;	down=1415;	loss=2;	lat=32;	ip=192.168.29.253;	proto=TCP;	port=25
+1765027437561	74	anomaly=NONE;	pkt=113;	up=319;	down=740;	loss=0;	lat=17;	ip=192.168.148.204;	proto=TCP;	port=110
+1765027438063	75	anomaly=EXFIL;	pkt=3695;	up=19454;	down=186;	loss=0;	lat=24;	ip=185.220.101.1;	proto=HTTPS;	port=3389
+1765027438567	76	anomaly=NONE;	pkt=113;	up=58;	down=980;	loss=2;	lat=15;	ip=8.8.8.8;	proto=TCP;	port=110
+1765027439080	77	anomaly=NONE;	pkt=12;	up=226;	down=1430;	loss=0;	lat=30;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765027439584	78	anomaly=NONE;	pkt=276;	up=214;	down=1464;	loss=0;	lat=66;	ip=8.8.8.8;	proto=UDP;	port=161
+1765027440093	79	anomaly=NONE;	pkt=123;	up=110;	down=642;	loss=0;	lat=19;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765027440597	80	anomaly=DDOS;	pkt=39331;	up=37119;	down=58646;	loss=31;	lat=1991;	ip=156.21.182.91;	proto=UDP;	port=8080
+1765027441103	81	anomaly=EXFIL;	pkt=4104;	up=12562;	down=152;	loss=2;	lat=115;	ip=54.239.28.85;	proto=HTTPS;	port=3389
+1765027441606	82	anomaly=MITM;	pkt=303;	up=924;	down=265;	loss=7;	lat=316;	ip=203.0.113.116;	proto=TCP;	port=3128
+1765027442110	83	anomaly=NONE;	pkt=249;	up=256;	down=1522;	loss=1;	lat=87;	ip=8.8.8.8;	proto=UDP;	port=123
+1765027442620	84	anomaly=EXFIL;	pkt=2781;	up=11267;	down=334;	loss=2;	lat=53;	ip=54.239.28.85;	proto=HTTPS;	port=21
+1765027443126	85	anomaly=EXFIL;	pkt=3792;	up=12287;	down=359;	loss=0;	lat=50;	ip=13.107.42.14;	proto=HTTPS;	port=3389
+1765027443630	86	anomaly=MITM;	pkt=293;	up=829;	down=1383;	loss=9;	lat=198;	ip=203.0.113.142;	proto=TCP;	port=3128
+1765028293928	87	anomaly=NONE;pkt=147;up=240;down=1691;loss=0;lat=23;ip=8.8.8.8;proto=UDP;port=161
+1765028294456	88	anomaly=NONE;pkt=245;up=56;down=1837;loss=0;lat=48;ip=192.168.165.208;proto=UDP;port=123
+1765028294968	89	anomaly=EXFIL;pkt=127;up=6955;down=181;loss=2;lat=100;ip=54.239.28.85;proto=HTTPS;port=443
+1765028295479	90	anomaly=EXFIL;pkt=2901;up=15348;down=289;loss=0;lat=69;ip=185.220.101.1;proto=HTTPS;port=3389
+1765028295983	91	anomaly=NONE;pkt=167;up=38;down=546;loss=1;lat=32;ip=8.8.8.8;proto=UDP;port=5683
+1765028296496	92	anomaly=MITM;pkt=196;up=616;down=570;loss=9;lat=454;ip=203.0.113.39;proto=TCP;port=443
+1765028297012	93	anomaly=NONE;pkt=147;up=117;down=1162;loss=2;lat=16;ip=8.8.8.8;proto=TCP;port=22
+1765028297526	94	anomaly=NONE;pkt=246;up=79;down=1840;loss=2;lat=69;ip=8.8.8.8;proto=UDP;port=161
+1765028298037	95	anomaly=EXFIL;pkt=3370;up=15163;down=95;loss=0;lat=79;ip=185.220.101.1;proto=HTTPS;port=21
+1765028298547	96	anomaly=EXFIL;pkt=2848;up=14365;down=153;loss=1;lat=123;ip=13.107.42.14;proto=HTTPS;port=443
+1765028299051	97	anomaly=NONE;pkt=220;up=70;down=57;loss=2;lat=33;ip=192.168.215.142;proto=UDP;port=53
+1765028299560	98	anomaly=NONE;pkt=10;up=164;down=1733;loss=0;lat=21;ip=192.168.198.85;proto=UDP;port=5683
+1765028300072	99	anomaly=NONE;pkt=292;up=212;down=769;loss=0;lat=21;ip=8.8.8.8;proto=TCP;port=25
+1765028300575	100	anomaly=NONE;pkt=9;up=307;down=1492;loss=1;lat=29;ip=8.8.8.8;proto=TCP;port=8080
+1765028301087	101	anomaly=NONE;pkt=71;up=427;down=1085;loss=2;lat=69;ip=8.8.8.8;proto=TCP;port=8080
+1765028301590	102	anomaly=NONE;pkt=39;up=321;down=1217;loss=0;lat=72;ip=8.8.8.8;proto=TCP;port=8080
+1765028302101	103	anomaly=NONE;pkt=189;up=191;down=133;loss=0;lat=82;ip=192.168.145.35;proto=TCP;port=110
+1765028302613	104	anomaly=DDOS;pkt=56529;up=45394;down=65050;loss=57;lat=3385;ip=25.59.75.39;proto=UDP;port=443
+1765028303124	105	anomaly=NONE;pkt=52;up=21;down=1632;loss=1;lat=48;ip=192.168.212.183;proto=TCP;port=22
+1765028303637	106	anomaly=NONE;pkt=76;up=11;down=845;loss=2;lat=12;ip=192.168.93.236;proto=TCP;port=80
+1765028304140	107	anomaly=MITM;pkt=111;up=368;down=1743;loss=5;lat=166;ip=203.0.113.41;proto=TCP;port=443
+1765028304653	108	anomaly=NONE;pkt=282;up=306;down=195;loss=2;lat=9;ip=8.8.8.8;proto=TCP;port=110
+1765028305165	109	anomaly=NONE;pkt=102;up=447;down=172;loss=1;lat=68;ip=192.168.86.48;proto=TCP;port=21
+1765028305667	110	anomaly=MITM;pkt=437;up=518;down=1423;loss=6;lat=333;ip=203.0.113.251;proto=TCP;port=8080
+1765028306178	111	anomaly=NONE;pkt=244;up=324;down=1409;loss=0;lat=27;ip=8.8.8.8;proto=UDP;port=53
+1765028306681	112	anomaly=MITM;pkt=332;up=646;down=1571;loss=5;lat=260;ip=203.0.113.135;proto=TCP;port=8443
+1765028307191	113	anomaly=NONE;pkt=34;up=439;down=1156;loss=1;lat=39;ip=192.168.17.132;proto=UDP;port=5683
+1765028307704	114	anomaly=NONE;pkt=67;up=189;down=1743;loss=0;lat=64;ip=8.8.8.8;proto=UDP;port=123
+1765028308217	115	anomaly=NONE;pkt=217;up=241;down=1098;loss=2;lat=20;ip=8.8.8.8;proto=TCP;port=22
+1765028308729	116	anomaly=NONE;pkt=180;up=302;down=1026;loss=0;lat=57;ip=8.8.8.8;proto=UDP;port=1883
+1765028309233	117	anomaly=DDOS;pkt=24760;up=26193;down=67783;loss=24;lat=2471;ip=135.111.68.204;proto=UDP;port=53
+1765028309744	118	anomaly=NONE;pkt=82;up=39;down=638;loss=2;lat=71;ip=8.8.8.8;proto=TCP;port=8080
+1765028310247	119	anomaly=DDOS;pkt=87420;up=33188;down=77522;loss=57;lat=1701;ip=217.187.150.90;proto=TCP-SYN;port=80
+1765028310761	120	anomaly=DDOS;pkt=13341;up=36050;down=17975;loss=41;lat=1816;ip=55.130.121.70;proto=TCP-SYN;port=80
+1765028311263	121	anomaly=DDOS;pkt=46888;up=27841;down=25443;loss=30;lat=669;ip=46.32.109.155;proto=TCP-SYN;port=8080
+1765028311776	122	anomaly=EXFIL;pkt=1443;up=11551;down=473;loss=2;lat=132;ip=185.220.101.1;proto=HTTPS;port=443
+1765028312279	123	anomaly=NONE;pkt=289;up=278;down=1549;loss=1;lat=66;ip=192.168.235.24;proto=TCP;port=25
+1765028312792	124	anomaly=DDOS;pkt=76396;up=30283;down=16171;loss=39;lat=2900;ip=131.87.49.188;proto=UDP;port=8080
+1765028313295	125	anomaly=DDOS;pkt=84895;up=30505;down=33912;loss=33;lat=2552;ip=84.5.198.46;proto=TCP-SYN;port=3389
+1765028313819	126	anomaly=NONE;pkt=168;up=360;down=873;loss=2;lat=41;ip=8.8.8.8;proto=UDP;port=1883
+1765028314322	127	anomaly=NONE;pkt=149;up=230;down=1193;loss=2;lat=91;ip=8.8.8.8;proto=TCP;port=443
+1765028314835	128	anomaly=EXFIL;pkt=1824;up=5322;down=132;loss=0;lat=103;ip=185.220.101.1;proto=HTTPS;port=3389
+1765028315339	129	anomaly=NONE;pkt=287;up=190;down=773;loss=1;lat=87;ip=192.168.213.254;proto=UDP;port=5683
