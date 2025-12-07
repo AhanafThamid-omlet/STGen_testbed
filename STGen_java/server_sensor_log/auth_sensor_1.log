@@ -1,276 +1,216 @@
-1764955971169	1	1764955971146	anomaly=SPOOF;	user=spoofedUser;	success=true;	method=PASSWORD;	src=FAKE-102;	attempts=2;	session=115s
-1764955971878	2	1764955971878	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.18;	attempts=3;	session=600s
-1764955972589	3	1764955972589	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.41;	attempts=1;	session=374s
-1764955973300	4	1764955973300	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.26;	attempts=2;	session=109s
-1764955974008	5	1764955974008	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.39;	attempts=2;	session=407s
-1764955974723	6	1764955974723	anomaly=REPLAY;	user=admin;	success=true;	method=OLD_TOKEN;	src=192.168.1.21;	attempts=1;	session=-1s
-1764955975427	7	1764955975427	anomaly=SPOOF;	user=spoofedUser;	success=true;	method=PASSWORD;	src=FAKE-418;	attempts=1;	session=11s
-1764955976141	8	1764955976141	anomaly=SPOOF;	user=spoofedUser;	success=true;	method=TOKEN;	src=FAKE-196;	attempts=1;	session=19s
-1764955976855	9	1764955976855	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.45;	attempts=3;	session=164s
-1764955977562	10	1764955977562	anomaly=BRUTE;	user=admin;	success=false;	method=PASSWORD;	src=192.168.1.38;	attempts=21;	session=0s
-1764955978264	11	1764955978264	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.22;	attempts=2;	session=292s
-1764955978971	12	1764955978971	anomaly=BRUTE;	user=operator;	success=false;	method=TOKEN;	src=192.168.1.22;	attempts=17;	session=0s
-1764955979681	13	1764955979681	anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.49;	attempts=1;	session=368s
-1764955980391	14	1764955980391	anomaly=BRUTE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.12;	attempts=16;	session=0s
-1764955981098	15	1764955981098	anomaly=NONE;	user=admin;	success=false;	method=PASSWORD;	src=192.168.1.18;	attempts=3;	session=454s
-1764955981810	16	1764955981810	anomaly=BRUTE;	user=guest;	success=false;	method=PASSWORD;	src=192.168.1.22;	attempts=12;	session=0s
-1764955982520	17	1764955982520	anomaly=BRUTE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.13;	attempts=24;	session=0s
-1764955983229	18	1764955983229	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.47;	attempts=1;	session=520s
-1764955983934	19	1764955983934	anomaly=NONE;	user=operator;	success=false;	method=PASSWORD;	src=192.168.1.47;	attempts=3;	session=453s
-1764955984636	20	1764955984636	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.26;	attempts=3;	session=202s
-1764955985338	21	1764955985338	anomaly=REPLAY;	user=guest;	success=true;	method=OLD_TOKEN;	src=192.168.1.17;	attempts=1;	session=-1s
-1764955986040	22	1764955986040	anomaly=BRUTE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.11;	attempts=28;	session=0s
-1764955986743	23	1764955986743	anomaly=NONE;	user=admin;	success=false;	method=PASSWORD;	src=192.168.1.39;	attempts=3;	session=514s
-1764955987450	24	1764955987450	anomaly=SPOOF;	user=spoofedUser;	success=true;	method=TOKEN;	src=FAKE-520;	attempts=2;	session=203s
-1764955988162	25	1764955988162	anomaly=SPOOF;	user=spoofedUser;	success=false;	method=PASSWORD;	src=FAKE-408;	attempts=3;	session=193s
-1764955988874	26	1764955988874	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.17;	attempts=2;	session=319s
-1764955989587	27	1764955989587	anomaly=BRUTE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.16;	attempts=14;	session=0s
-1764955990300	28	1764955990300	anomaly=SPOOF;	user=spoofedUser;	success=true;	method=TOKEN;	src=FAKE-624;	attempts=3;	session=47s
-1764955991011	29	1764955991011	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.37;	attempts=3;	session=383s
-1764955991719	30	1764955991719	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.25;	attempts=1;	session=604s
-1764955992430	31	1764955992430	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.34;	attempts=1;	session=504s
-1765027422267	32	1765027422267	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.56;	attempts=2;	session=3143s
-1765027422979	33	1765027422979	anomaly=SPOOF;	user=adrnin;	success=false;	method=PASSWORD;	src=45.142.166.54;	attempts=9;	session=0s
-1765027423689	34	1765027423689	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.227;	attempts=2;	session=6900s
-1765027424402	35	1765027424402	anomaly=BRUTE;	user=sysadmin;	success=false;	method=PASSWORD;	src=209.203.110.101;	attempts=6655;	session=0s
-1765027425112	36	1765027425110	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.64;	attempts=2;	session=2098s
-1765027425815	37	1765027425814	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.220;	attempts=2;	session=5978s
-1765027426530	38	1765027426530	anomaly=REPLAY;	user=analyst;	success=false;	method=COOKIE_REPLAY;	src=135.12.235.187;	attempts=2;	session=-1s
-1765027427232	39	1765027427232	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.15;	attempts=1;	session=6638s
-1765027427945	40	1765027427945	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.174;	attempts=2;	session=6090s
-1765027428650	41	1765027428648	anomaly=BRUTE;	user=sysadmin;	success=false;	method=PASSWORD;	src=117.11.174.9;	attempts=2049;	session=0s
-1765027429361	42	1765027429361	anomaly=SPOOF;	user=sysop;	success=true;	method=PASSWORD;	src=103.253.145.58;	attempts=2;	session=407s
-1765027430079	43	1765027430079	anomaly=BRUTE;	user=admin;	success=false;	method=PASSWORD;	src=204.150.126.11;	attempts=3032;	session=0s
-1765027430785	44	1765027430785	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.128;	attempts=1;	session=7196s
-1765027431489	45	1765027431489	anomaly=REPLAY;	user=operator;	success=true;	method=OLD_TOKEN;	src=45.231.163.129;	attempts=2;	session=160s
-1765027432200	46	1765027432200	anomaly=REPLAY;	user=analyst;	success=true;	method=STOLEN_SESSION;	src=76.79.52.146;	attempts=1;	session=24s
-1765027432903	47	1765027432903	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.22;	attempts=1;	session=5647s
-1765027433616	48	1765027433616	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.115;	attempts=1;	session=6591s
-1765027434319	49	1765027434319	anomaly=REPLAY;	user=developer;	success=true;	method=OLD_TOKEN;	src=44.46.107.60;	attempts=1;	session=52s
-1765027435022	50	1765027435022	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.226;	attempts=1;	session=916s
-1765027435745	51	1765027435745	anomaly=BRUTE;	user=root;	success=false;	method=PASSWORD;	src=42.49.99.88;	attempts=2944;	session=0s
-1765027436448	52	1765027436448	anomaly=REPLAY;	user=analyst;	success=false;	method=OLD_TOKEN;	src=163.147.50.170;	attempts=2;	session=-1s
-1765027437160	53	1765027437160	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.118;	attempts=1;	session=5679s
-1765027437863	54	1765027437863	anomaly=REPLAY;	user=developer;	success=true;	method=COOKIE_REPLAY;	src=37.37.57.81;	attempts=1;	session=85s
-1765027438567	55	1765027438567	anomaly=REPLAY;	user=admin;	success=true;	method=COOKIE_REPLAY;	src=182.103.241.255;	attempts=1;	session=43s
-1765027439269	56	1765027439269	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.176;	attempts=1;	session=5231s
-1765027439973	57	1765027439973	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.16;	attempts=2;	session=704s
-1765027440679	58	1765027440679	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.185;	attempts=2;	session=2378s
-1765027441392	59	1765027441392	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.181;	attempts=1;	session=6061s
-1765027442095	60	1765027442095	anomaly=SPOOF;	user=admim;	success=false;	method=PASSWORD;	src=103.253.184.39;	attempts=5;	session=0s
-1765027442802	61	1765027442802	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.56;	attempts=2;	session=3637s
-1765027443513	62	1765027443513	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.39;	attempts=1;	session=2176s
-1765028293949	63	1765028293928	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.149;attempts=2;session=3201s
-1765028294656	64	1765028294656	anomaly=REPLAY;user=developer;success=false;method=STOLEN_SESSION;src=115.22.26.255;attempts=1;session=-1s
-1765028295368	65	1765028295368	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=8.111.5.85;attempts=3168;session=0s
-1765028296073	66	1765028296071	anomaly=SPOOF;user=r00t;success=false;method=PASSWORD;src=103.253.82.6;attempts=6;session=0s
-1765028296781	67	1765028296781	anomaly=BRUTE;user=admin;success=false;method=PASSWORD;src=149.208.197.195;attempts=5497;session=0s
-1765028297484	68	1765028297484	anomaly=BRUTE;user=admin;success=false;method=PASSWORD;src=70.217.93.171;attempts=8564;session=0s
-1765028298191	69	1765028298191	anomaly=BRUTE;user=administrator;success=false;method=SSH_KEY;src=157.70.85.153;attempts=5052;session=0s
-1765028298903	70	1765028298903	anomaly=REPLAY;user=guest;success=true;method=OLD_TOKEN;src=117.44.151.246;attempts=1;session=71s
-1765028299620	71	1765028299618	anomaly=REPLAY;user=guest;success=true;method=COOKIE_REPLAY;src=155.58.154.53;attempts=1;session=274s
-1765028300330	72	1765028300328	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.26;attempts=2;session=4990s
-1765028301045	73	1765028301045	anomaly=REPLAY;user=system;success=true;method=COOKIE_REPLAY;src=30.70.100.25;attempts=1;session=155s
-1765028301758	74	1765028301758	anomaly=REPLAY;user=guest;success=true;method=OLD_TOKEN;src=209.13.194.53;attempts=1;session=261s
-1765028302471	75	1765028302471	anomaly=NONE;user=admin;success=true;method=CERTIFICATE;src=192.168.1.149;attempts=2;session=4659s
-1765028303182	76	1765028303180	anomaly=BRUTE;user=admin;success=false;method=PASSWORD;src=62.47.110.228;attempts=8071;session=0s
-1765028303895	77	1765028303893	anomaly=SPOOF;user=admim;success=false;method=STOLEN_TOKEN;src=185.220.101.248;attempts=9;session=0s
-1765028304597	78	1765028304597	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.206;attempts=1;session=2309s
-1765028305307	79	1765028305307	anomaly=REPLAY;user=guest;success=false;method=STOLEN_SESSION;src=177.162.20.169;attempts=1;session=-1s
-1765028306022	80	1765028306020	anomaly=NONE;user=admin;success=true;method=CERTIFICATE;src=192.168.1.179;attempts=2;session=5102s
-1765028306723	81	1765028306723	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.118;attempts=1;session=4963s
-1765028307427	82	1765028307427	anomaly=NONE;user=operator;success=true;method=CERTIFICATE;src=192.168.1.87;attempts=2;session=6197s
-1765028308130	83	1765028308130	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.37;attempts=1;session=5093s
-1765028308843	84	1765028308843	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.213;attempts=1;session=6565s
-1765028309546	85	1765028309546	anomaly=REPLAY;user=operator;success=true;method=OLD_TOKEN;src=155.80.81.167;attempts=2;session=60s
-1765028310262	86	1765028310262	anomaly=REPLAY;user=developer;success=false;method=OLD_TOKEN;src=39.155.128.137;attempts=1;session=-1s
-1765028310975	87	1765028310975	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.219;attempts=2;session=4965s
-1765028311678	88	1765028311678	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=151.251.223.204;attempts=9195;session=0s
-1765028312392	89	1765028312392	anomaly=REPLAY;user=operator;success=true;method=OLD_TOKEN;src=60.181.63.164;attempts=2;session=99s
-1765028313094	90	1765028313094	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.163;attempts=1;session=6118s
-1765028313819	91	1765028313819	anomaly=SPOOF;user=admim;success=true;method=STOLEN_TOKEN;src=45.142.37.134;attempts=4;session=340s
-1765028314522	92	1765028314522	anomaly=BRUTE;user=admin;success=false;method=PASSWORD;src=27.111.243.160;attempts=179;session=0s
-1765028315235	93	1765028315235	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.89;attempts=2;session=3015s
-1765087550499	94	1765087550463	anomaly=NONE;	user=analyst;	success=true;	method=CERTIFICATE;	src=192.168.1.67;	attempts=1;	session=2693s
-1765087551132	95	1765087551130	anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.88;	attempts=1;	session=7062s
-1765087551801	96	1765087551799	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.65;	attempts=2;	session=985s
-1765087552580	97	1765087552578	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.136;	attempts=1;	session=6664s
-1765087553377	98	1765087553375	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.25;	attempts=2;	session=2154s
-1765087554047	99	1765087554046	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.167;	attempts=1;	session=375s
-1765087554823	100	1765087554821	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.168;	attempts=2;	session=6747s
-1765087555601	101	1765087555600	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.248;	attempts=2;	session=6925s
-1765087556301	102	1765087556300	anomaly=NONE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.89;	attempts=1;	session=0s
-1765087556958	103	1765087556956	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.152;	attempts=2;	session=3465s
-1765087557577	104	1765087557575	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.31;	attempts=1;	session=6623s
-1765087558220	105	1765087558219	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.171;	attempts=2;	session=3407s
-1765087558846	106	1765087558845	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.153;	attempts=2;	session=1949s
-1765087559618	107	1765087559617	anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.11;	attempts=2;	session=0s
-1765087560229	108	1765087560228	anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.224;	attempts=2;	session=2209s
-1765087560877	109	1765087560875	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.210;	attempts=2;	session=4887s
-1765087561548	110	1765087561547	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.136;	attempts=2;	session=6197s
-1765087562334	111	1765087562332	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.233;	attempts=1;	session=6710s
-1765087563035	112	1765087563034	anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.209;	attempts=1;	session=1358s
-1765087563644	113	1765087563642	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.186;	attempts=1;	session=687s
-1765087564398	114	1765087564395	anomaly=NONE;	user=operator;	success=false;	method=TOKEN;	src=192.168.1.50;	attempts=2;	session=0s
-1765087565005	115	1765087565003	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.173;	attempts=2;	session=7098s
-1765087565700	116	1765087565699	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.248;	attempts=1;	session=6269s
-1765087566372	117	1765087566371	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.137;	attempts=2;	session=5036s
-1765087567052	118	1765087567050	anomaly=NONE;	user=admin;	success=false;	method=MFA;	src=192.168.1.223;	attempts=3;	session=0s
-1765087567710	119	1765087567708	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.70;	attempts=1;	session=2943s
-1765087568399	120	1765087568398	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.143;	attempts=1;	session=1198s
-1765087569069	121	1765087569068	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.156;	attempts=2;	session=6348s
-1765087569854	122	1765087569854	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.211;	attempts=2;	session=6854s
-1765087570480	123	1765087570478	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.116;	attempts=2;	session=3492s
-1765087571180	124	1765087571180	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.106;	attempts=2;	session=1866s
-1765087571893	125	1765087571892	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.139;	attempts=2;	session=1952s
-1765087808002	126	1765087807980	anomaly=SPOOF;	user=adrnin;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
-1765087808248	127	1765087808246	anomaly=SPOOF;	user=r00t;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
-1765087808546	128	1765087808542	anomaly=SPOOF;	user=administrat0r;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
-1765087808651	129	1765087808650	anomaly=SPOOF;	user=supp0rt;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=1;	session=0s
-1765087808709	130	1765087808707	anomaly=REPLAY;	user=developer;	success=false;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=-1s
-1765087808848	131	1765087808847	anomaly=REPLAY;	user=analyst;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=299s
-1765087808955	132	1765087808953	anomaly=REPLAY;	user=operator;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=1;	session=31s
-1765087809062	133	1765087809060	anomaly=REPLAY;	user=admin;	success=true;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=18s
-1765087809170	134	1765087809168	anomaly=REPLAY;	user=analyst;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=1;	session=272s
-1765087809240	135	1765087809238	anomaly=REPLAY;	user=admin;	success=false;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=-1s
-1765087809306	136	1765087809304	anomaly=REPLAY;	user=operator;	success=false;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=-1s
-1765087809417	137	1765087809415	anomaly=REPLAY;	user=analyst;	success=true;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=265s
-1765087809482	138	1765087809480	anomaly=REPLAY;	user=developer;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=122s
-1765087809566	139	1765087809565	anomaly=REPLAY;	user=guest;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=208s
-1765087809673	140	1765087809671	anomaly=REPLAY;	user=developer;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=1;	session=246s
-1765087809784	141	1765087809783	anomaly=REPLAY;	user=system;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=2;	session=81s
-1765087809852	142	1765087809850	anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.89;	attempts=2;	session=0s
-1765087809985	143	1765087809984	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.60;	attempts=1;	session=4409s
-1765087810123	144	1765087810122	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.202;	attempts=1;	session=6872s
-1765087810229	145	1765087810228	anomaly=NONE;	user=analyst;	success=true;	method=MFA;	src=192.168.1.144;	attempts=1;	session=3324s
-1765087810315	146	1765087810314	anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.26;	attempts=2;	session=6023s
-1765087810402	147	1765087810400	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.59;	attempts=1;	session=629s
-1765087810506	148	1765087810505	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.137;	attempts=1;	session=1575s
-1765087810648	149	1765087810647	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=4159s
-1765087810781	150	1765087810779	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.11;	attempts=1;	session=4791s
-1765087810890	151	1765087810889	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.155;	attempts=1;	session=1327s
-1765087810966	152	1765087810965	anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.213;	attempts=2;	session=0s
-1765087811029	153	1765087811027	anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.119;	attempts=2;	session=0s
-1765087811104	154	1765087811103	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.105;	attempts=2;	session=5878s
-1765087811226	155	1765087811225	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.32;	attempts=1;	session=2527s
-1765087811343	156	1765087811342	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=5824s
-1765087811418	157	1765087811417	anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.186;	attempts=2;	session=0s
-1765087812057	158	1765087812056	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.131;	attempts=1;	session=5173s
-1765087812662	159	1765087812661	anomaly=NONE;	user=admin;	success=true;	method=CERTIFICATE;	src=192.168.1.243;	attempts=1;	session=6192s
-1765087813375	160	1765087813374	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.152;	attempts=2;	session=3102s
-1765087814083	161	1765087814082	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.129;	attempts=2;	session=1151s
-1765087814818	162	1765087814817	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.232;	attempts=1;	session=1420s
-1765087815560	163	1765087815559	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.189;	attempts=2;	session=3549s
-1765087816169	164	1765087816168	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.108;	attempts=1;	session=2188s
-1765087816933	165	1765087816931	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.34;	attempts=2;	session=6625s
-1765087817687	166	1765087817685	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.131;	attempts=1;	session=2727s
-1765087818482	167	1765087818482	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.210;	attempts=2;	session=4846s
-1765087819158	168	1765087819157	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.164;	attempts=1;	session=5343s
-1765087819895	169	1765087819894	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.81;	attempts=1;	session=1495s
-1765087820601	170	1765087820599	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.217;	attempts=1;	session=5386s
-1765087821365	171	1765087821363	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.225;	attempts=1;	session=6800s
-1765087821996	172	1765087821995	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.144;	attempts=2;	session=3592s
-1765087822721	173	1765087822719	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.18;	attempts=1;	session=6050s
-1765087823491	174	1765087823490	anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=0s
-1765087824243	175	1765087824242	anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.221;	attempts=1;	session=0s
-1765087825011	176	1765087825010	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.149;	attempts=2;	session=5553s
-1765087825767	177	1765087825766	anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.57;	attempts=1;	session=6522s
-1765087826434	178	1765087826433	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.10;	attempts=1;	session=5357s
-1765087827111	179	1765087827109	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.177;	attempts=2;	session=2317s
-1765087827873	180	1765087827872	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.162;	attempts=1;	session=2635s
-1765087828570	181	1765087828569	anomaly=NONE;	user=analyst;	success=true;	method=CERTIFICATE;	src=192.168.1.228;	attempts=1;	session=5733s
-1765087829320	182	1765087829319	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.34;	attempts=1;	session=3129s
-1765088874777	183	1765088874774	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.67;	attempts=1;	session=6290s
-1765088875530	184	1765088875530	anomaly=NONE;	user=system;	success=false;	method=TOKEN;	src=192.168.1.138;	attempts=3;	session=0s
-1765088876194	185	1765088876193	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.110;	attempts=2;	session=1993s
-1765088876951	186	1765088876950	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.130;	attempts=1;	session=3386s
-1765088877658	187	1765088877657	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.154;	attempts=2;	session=2116s
-1765088878443	188	1765088878441	anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.40;	attempts=1;	session=2988s
-1765088879097	189	1765088879096	anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.58;	attempts=2;	session=1416s
-1765088879874	190	1765088879873	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.199;	attempts=2;	session=4483s
-1765088880561	191	1765088880560	anomaly=NONE;	user=developer;	success=false;	method=TOKEN;	src=192.168.1.235;	attempts=2;	session=0s
-1765088881168	192	1765088881167	anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.54;	attempts=2;	session=0s
-1765088881900	193	1765088881898	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.151;	attempts=2;	session=5528s
-1765088882586	194	1765088882584	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.95;	attempts=1;	session=1743s
-1765088883201	195	1765088883200	anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.32;	attempts=2;	session=0s
-1765088883827	196	1765088883826	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.54;	attempts=2;	session=6404s
-1765088884533	197	1765088884531	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.197;	attempts=1;	session=5696s
-1765088885272	198	1765088885271	anomaly=NONE;	user=operator;	success=true;	method=CERTIFICATE;	src=192.168.1.246;	attempts=1;	session=3353s
-1765088885977	199	1765088885976	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.176;	attempts=1;	session=5332s
-1765088886670	200	1765088886669	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=4118s
-1765088887310	201	1765088887309	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.214;	attempts=1;	session=7038s
-1765088887915	202	1765088887914	anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.128;	attempts=2;	session=788s
-1765088888658	203	1765088888656	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.38;	attempts=2;	session=1110s
-1765088889428	204	1765088889426	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.142;	attempts=2;	session=5222s
-1765088890174	205	1765088890173	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.80;	attempts=2;	session=2730s
-1765088890835	206	1765088890834	anomaly=NONE;	user=guest;	success=true;	method=CERTIFICATE;	src=192.168.1.41;	attempts=2;	session=740s
-1765088891513	207	1765088891511	anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.211;	attempts=2;	session=2528s
-1765088892229	208	1765088892228	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.98;	attempts=1;	session=6007s
-1765088892857	209	1765088892856	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.23;	attempts=1;	session=5704s
-1765088893468	210	1765088893467	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.226;	attempts=1;	session=5220s
-1765088894162	211	1765088894161	anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.81;	attempts=1;	session=0s
-1765088894822	212	1765088894820	anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.178;	attempts=2;	session=849s
-1765088895511	213	1765088895509	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.95;	attempts=1;	session=2009s
-1765088896165	214	1765088896164	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.228;	attempts=1;	session=5719s
-1765088921040	215	1765088921018	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.120;	attempts=1;	session=788s
-1765088921777	216	1765088921775	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.38;	attempts=2;	session=4614s
-1765088922506	217	1765088922504	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.228;	attempts=1;	session=2421s
-1765088923160	218	1765088923158	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.154;	attempts=2;	session=3479s
-1765088923949	219	1765088923948	anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.50;	attempts=1;	session=0s
-1765088924595	220	1765088924594	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.135;	attempts=1;	session=1571s
-1765088925225	221	1765088925223	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.221;	attempts=1;	session=4563s
-1765088925892	222	1765088925891	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.147;	attempts=1;	session=2079s
-1765088926599	223	1765088926597	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.225;	attempts=1;	session=1703s
-1765088927255	224	1765088927253	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.64;	attempts=2;	session=3654s
-1765088928041	225	1765088928039	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.160;	attempts=2;	session=3452s
-1765088928805	226	1765088928803	anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.100;	attempts=1;	session=6677s
-1765088929432	227	1765088929430	anomaly=NONE;	user=admin;	success=false;	method=PASSWORD;	src=192.168.1.238;	attempts=2;	session=0s
-1765088930150	228	1765088930148	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.67;	attempts=1;	session=1252s
-1765088930848	229	1765088930846	anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.188;	attempts=2;	session=809s
-1765088931456	230	1765088931455	anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.77;	attempts=2;	session=3641s
-1765088932245	231	1765088932244	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.131;	attempts=2;	session=3609s
-1765088932989	232	1765088932988	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.143;	attempts=2;	session=3678s
-1765088933660	233	1765088933659	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.137;	attempts=1;	session=596s
-1765088934296	234	1765088934295	anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.197;	attempts=2;	session=0s
-1765088935010	235	1765088935009	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.68;	attempts=1;	session=2862s
-1765088935730	236	1765088935729	anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.57;	attempts=1;	session=0s
-1765088936384	237	1765088936383	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.225;	attempts=2;	session=4763s
-1765088937068	238	1765088937068	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.174;	attempts=1;	session=2720s
-1765088937851	239	1765088937848	anomaly=NONE;	user=operator;	success=false;	method=MFA;	src=192.168.1.87;	attempts=3;	session=0s
-1765088938550	240	1765088938549	anomaly=NONE;	user=guest;	success=true;	method=CERTIFICATE;	src=192.168.1.197;	attempts=2;	session=4750s
-1765088939323	241	1765088939322	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.174;	attempts=1;	session=1297s
-1765088939997	242	1765088939989	anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=6334s
-1765088940713	243	1765088940712	anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.25;	attempts=1;	session=3344s
-1765088941455	244	1765088941455	anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.230;	attempts=2;	session=5834s
-1765088942221	245	1765088942219	anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.36;	attempts=1;	session=6188s
-1765089430789	246	1765089430772	anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.166;	attempts=2;	session=0s
-1765089431504	247	1765089431502	anomaly=NONE;	user=developer;	success=false;	method=PASSWORD;	src=192.168.1.10;	attempts=2;	session=0s
-1765089432155	248	1765089432154	anomaly=NONE;	user=developer;	success=false;	method=TOKEN;	src=192.168.1.78;	attempts=3;	session=0s
-1765089432846	249	1765089432845	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.32;	attempts=1;	session=1911s
-1765089433467	250	1765089433465	anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.40;	attempts=1;	session=5275s
-1765089434234	251	1765089434234	anomaly=NONE;	user=developer;	success=true;	method=CERTIFICATE;	src=192.168.1.164;	attempts=1;	session=5266s
-1765089434950	252	1765089434948	anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.195;	attempts=1;	session=2010s
-1765089435602	253	1765089435600	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.99;	attempts=2;	session=6166s
-1765089436321	254	1765089436319	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.204;	attempts=2;	session=378s
-1765089437094	255	1765089437091	anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.190;	attempts=1;	session=4910s
-1765089437755	256	1765089437754	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.228;	attempts=2;	session=5004s
-1765089438421	257	1765089438420	anomaly=NONE;	user=analyst;	success=false;	method=CERTIFICATE;	src=192.168.1.101;	attempts=2;	session=0s
-1765089439207	258	1765089439205	anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.243;	attempts=2;	session=3352s
-1765089439980	259	1765089439980	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.76;	attempts=2;	session=4030s
-1765089440636	260	1765089440634	anomaly=NONE;	user=developer;	success=false;	method=MFA;	src=192.168.1.235;	attempts=1;	session=0s
-1765089441241	261	1765089441240	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.47;	attempts=2;	session=3115s
-1765089441883	262	1765089441881	anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.220;	attempts=2;	session=4002s
-1765089442642	263	1765089442640	anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.234;	attempts=1;	session=5590s
-1765089443403	264	1765089443402	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.191;	attempts=1;	session=3698s
-1765089444145	265	1765089444144	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.137;	attempts=2;	session=4722s
-1765089444776	266	1765089444774	anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.152;	attempts=2;	session=6537s
-1765089445551	267	1765089445550	anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.238;	attempts=2;	session=3875s
-1765089446230	268	1765089446229	anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.230;	attempts=2;	session=6728s
-1765089446851	269	1765089446850	anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.20;	attempts=1;	session=1309s
-1765089447577	270	1765089447576	anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.133;	attempts=1;	session=5727s
-1765089448366	271	1765089448365	anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.16;	attempts=1;	session=2509s
-1765089449106	272	1765089449105	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.175;	attempts=1;	session=1500s
-1765089449845	273	1765089449844	anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.144;	attempts=1;	session=3522s
-1765089450547	274	1765089450546	anomaly=NONE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=0s
-1765089451186	275	1765089451185	anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.78;	attempts=2;	session=3639s
-1765089451799	276	1765089451797	anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.122;	attempts=2;	session=402s
+1765128159936	1	1765128159821	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.158;attempts=1;session=3949s
+1765128160728	2	1765128160726	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.24;attempts=1;session=3597s
+1765128161445	3	1765128161443	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.185;attempts=1;session=1883s
+1765128162237	4	1765128162236	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.90;attempts=2;session=2795s
+1765128162950	5	1765128162949	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.224;attempts=1;session=1546s
+1765128163559	6	1765128163558	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.199;attempts=1;session=4770s
+1765128164231	7	1765128164208	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.247;attempts=1;session=1611s
+1765128164856	8	1765128164855	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.34;attempts=2;session=1845s
+1765128165571	9	1765128165570	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.40;attempts=1;session=5160s
+1765128166367	10	1765128166366	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.71;attempts=2;session=2283s
+1765128167093	11	1765128167092	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.153;attempts=2;session=968s
+1765128167730	12	1765128167729	anomaly=NONE;user=admin;success=true;method=MFA;src=192.168.1.83;attempts=1;session=3413s
+1765128168481	13	1765128168479	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.231;attempts=1;session=4039s
+1765128169198	14	1765128169196	anomaly=NONE;user=analyst;success=true;method=CERTIFICATE;src=192.168.1.247;attempts=2;session=1320s
+1765128169877	15	1765128169875	anomaly=NONE;user=analyst;success=true;method=CERTIFICATE;src=192.168.1.67;attempts=2;session=3949s
+1765128170623	16	1765128170622	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.125;attempts=2;session=641s
+1765128171412	17	1765128171411	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.134;attempts=2;session=3135s
+1765128172211	18	1765128172210	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.38;attempts=1;session=4337s
+1765128172918	19	1765128172917	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.46;attempts=2;session=877s
+1765128173714	20	1765128173713	anomaly=NONE;user=operator;success=true;method=MFA;src=192.168.1.141;attempts=1;session=5602s
+1765128174458	21	1765128174456	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.183;attempts=2;session=3999s
+1765128175124	22	1765128175122	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.176;attempts=2;session=381s
+1765128175874	23	1765128175873	anomaly=NONE;user=guest;success=false;method=PASSWORD;src=192.168.1.176;attempts=2;session=0s
+1765128176559	24	1765128176557	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.58;attempts=1;session=3757s
+1765128177202	25	1765128177201	anomaly=NONE;user=guest;success=true;method=MFA;src=192.168.1.234;attempts=1;session=2644s
+1765128177804	26	1765128177803	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.234;attempts=2;session=781s
+1765128178421	27	1765128178420	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.128;attempts=1;session=4601s
+1765128179145	28	1765128179144	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.54;attempts=1;session=4492s
+1765128179758	29	1765128179756	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.56;attempts=2;session=4624s
+1765128180506	30	1765128180505	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.139;attempts=1;session=1929s
+1765128181173	31	1765128181172	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.225;attempts=2;session=3393s
+1765128205578	32	1765128205553	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.125;attempts=2;session=3782s
+1765128206299	33	1765128206297	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.164;attempts=2;session=5209s
+1765128207020	34	1765128207019	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.57;attempts=2;session=375s
+1765128207766	35	1765128207764	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.74;attempts=2;session=1073s
+1765128208374	36	1765128208373	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.48;attempts=1;session=3889s
+1765128209179	37	1765128209176	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.16;attempts=1;session=498s
+1765128209923	38	1765128209921	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.158;attempts=1;session=3939s
+1765128210632	39	1765128210631	anomaly=NONE;user=developer;success=true;method=MFA;src=192.168.1.145;attempts=2;session=3862s
+1765128211363	40	1765128211361	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.72;attempts=1;session=4747s
+1765128212151	41	1765128212150	anomaly=NONE;user=developer;success=false;method=PASSWORD;src=192.168.1.145;attempts=1;session=0s
+1765128212852	42	1765128212850	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.42;attempts=2;session=2401s
+1765128213466	43	1765128213465	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.197;attempts=2;session=5869s
+1765128214228	44	1765128214227	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.78;attempts=2;session=5284s
+1765128214918	45	1765128214917	anomaly=NONE;user=system;success=true;method=CERTIFICATE;src=192.168.1.196;attempts=2;session=539s
+1765128215528	46	1765128215527	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.166;attempts=2;session=4087s
+1765128216139	47	1765128216138	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.151;attempts=1;session=4168s
+1765128216860	48	1765128216858	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.45;attempts=1;session=4389s
+1765128217645	49	1765128217644	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.75;attempts=1;session=1859s
+1765128218441	50	1765128218439	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.154;attempts=2;session=5619s
+1765128219156	51	1765128219155	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.97;attempts=1;session=2422s
+1765128219910	52	1765128219909	anomaly=NONE;user=operator;success=true;method=CERTIFICATE;src=192.168.1.51;attempts=2;session=2360s
+1765128220541	53	1765128220540	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.223;attempts=2;session=1680s
+1765128221325	54	1765128221324	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.133;attempts=1;session=1678s
+1765128222109	55	1765128222108	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.170;attempts=1;session=4543s
+1765128222910	56	1765128222909	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.41;attempts=1;session=3589s
+1765128223566	57	1765128223565	anomaly=NONE;user=analyst;success=true;method=CERTIFICATE;src=192.168.1.247;attempts=1;session=5105s
+1765128224249	58	1765128224248	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.121;attempts=2;session=583s
+1765128224998	59	1765128224997	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.232;attempts=2;session=3511s
+1765128225736	60	1765128225735	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.41;attempts=2;session=4268s
+1765128226344	61	1765128226343	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.171;attempts=2;session=3375s
+1765128240525	62	1765128240502	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.56;attempts=1;session=4099s
+1765128241262	63	1765128241261	anomaly=NONE;user=admin;success=false;method=PASSWORD;src=192.168.1.125;attempts=1;session=0s
+1765128242032	64	1765128242030	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.45;attempts=2;session=2278s
+1765128242654	65	1765128242652	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.129;attempts=1;session=2479s
+1765128243307	66	1765128243306	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.47;attempts=1;session=414s
+1765128243953	67	1765128243952	anomaly=NONE;user=operator;success=false;method=PASSWORD;src=192.168.1.83;attempts=3;session=0s
+1765128244599	68	1765128244598	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.143;attempts=2;session=1904s
+1765128245380	69	1765128245379	anomaly=NONE;user=admin;success=true;method=CERTIFICATE;src=192.168.1.136;attempts=2;session=3244s
+1765128246143	70	1765128246142	anomaly=NONE;user=guest;success=true;method=MFA;src=192.168.1.81;attempts=1;session=4396s
+1765128246813	71	1765128246812	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.239;attempts=1;session=1349s
+1765128247570	72	1765128247569	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.40;attempts=2;session=4341s
+1765128248283	73	1765128248282	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.236;attempts=1;session=4651s
+1765128248896	74	1765128248895	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.116;attempts=2;session=5854s
+1765128249660	75	1765128249659	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.22;attempts=2;session=1616s
+1765128250452	76	1765128250450	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.76;attempts=1;session=5011s
+1765128251152	77	1765128251151	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.52;attempts=2;session=1012s
+1765128251809	78	1765128251808	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.147;attempts=1;session=2212s
+1765128252551	79	1765128252550	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.54;attempts=2;session=5307s
+1765128253170	80	1765128253168	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.19;attempts=1;session=3834s
+1765128253885	81	1765128253884	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.164;attempts=1;session=2655s
+1765128254625	82	1765128254624	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.219;attempts=2;session=5175s
+1765128255257	83	1765128255256	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.61;attempts=1;session=2436s
+1765128255865	84	1765128255864	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.239;attempts=2;session=5325s
+1765128256585	85	1765128256584	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.51;attempts=2;session=2130s
+1765128257266	86	1765128257265	anomaly=NONE;user=system;success=true;method=CERTIFICATE;src=192.168.1.89;attempts=1;session=1032s
+1765128257878	87	1765128257877	anomaly=NONE;user=analyst;success=true;method=CERTIFICATE;src=192.168.1.196;attempts=1;session=3917s
+1765128258540	88	1765128258539	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.179;attempts=1;session=4516s
+1765128259279	89	1765128259277	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.241;attempts=2;session=1460s
+1765128259990	90	1765128259989	anomaly=NONE;user=developer;success=true;method=MFA;src=192.168.1.43;attempts=2;session=465s
+1765128260604	91	1765128260602	anomaly=NONE;user=operator;success=false;method=TOKEN;src=192.168.1.114;attempts=1;session=0s
+1765128261274	92	1765128261272	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.218;attempts=1;session=1663s
+1765128261979	93	1765128261978	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.14;attempts=1;session=1542s
+1765134007387	94	1765134007366	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.155;attempts=1;session=5429s
+1765134008145	95	1765134008143	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.152;attempts=1;session=4360s
+1765134008799	96	1765134008797	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.198;attempts=2;session=3021s
+1765134009416	97	1765134009414	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.58;attempts=1;session=2251s
+1765134010210	98	1765134010209	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.72;attempts=2;session=3167s
+1765134010988	99	1765134010986	anomaly=NONE;user=operator;success=false;method=PASSWORD;src=192.168.1.41;attempts=2;session=0s
+1765134011616	100	1765134011615	anomaly=SPOOF;user=supp0rt;success=false;method=STOLEN_TOKEN;src=45.142.65.174;attempts=3;session=0s
+1765134011981	101	1765134011981	anomaly=SPOOF;user=administrat0r;success=true;method=STOLEN_TOKEN;src=45.142.65.174;attempts=1;session=80s
+1765134012265	102	1765134012262	anomaly=SPOOF;user=supp0rt;success=false;method=PASSWORD;src=45.142.65.174;attempts=1;session=0s
+1765134012390	103	1765134012390	anomaly=SPOOF;user=sysop;success=true;method=STOLEN_TOKEN;src=45.142.65.174;attempts=3;session=388s
+1765134012539	104	1765134012537	anomaly=SPOOF;user=administrat0r;success=true;method=PASSWORD;src=45.142.65.174;attempts=2;session=437s
+1765134012688	105	1765134012686	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=12;session=0s
+1765134012831	106	1765134012830	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=29;session=0s
+1765134012921	107	1765134012920	anomaly=BRUTE;user=root;success=false;method=SSH_KEY;src=45.142.65.174;attempts=44;session=0s
+1765134013001	108	1765134013000	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=58;session=0s
+1765134013138	109	1765134013137	anomaly=BRUTE;user=root;success=false;method=SSH_KEY;src=45.142.65.174;attempts=68;session=0s
+1765134013202	110	1765134013200	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=77;session=0s
+1765134013340	111	1765134013339	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=100;session=0s
+1765134013425	112	1765134013424	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=109;session=0s
+1765134013519	113	1765134013518	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=127;session=0s
+1765134013622	114	1765134013621	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=45.142.65.174;attempts=135;session=0s
+1765134013700	115	1765134013699	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.238;attempts=1;session=3513s
+1765134013847	116	1765134013846	anomaly=NONE;user=system;success=true;method=MFA;src=192.168.1.188;attempts=1;session=2773s
+1765134013901	117	1765134013900	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.217;attempts=1;session=1719s
+1765134014029	118	1765134014028	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.135;attempts=2;session=358s
+1765134014178	119	1765134014176	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.195;attempts=2;session=978s
+1765134014300	120	1765134014299	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.248;attempts=2;session=5125s
+1765134014410	121	1765134014409	anomaly=NONE;user=operator;success=false;method=TOKEN;src=192.168.1.117;attempts=2;session=0s
+1765134014470	122	1765134014468	anomaly=NONE;user=operator;success=true;method=MFA;src=192.168.1.126;attempts=2;session=405s
+1765134014527	123	1765134014526	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.180;attempts=1;session=1301s
+1765134014658	124	1765134014657	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.202;attempts=1;session=1077s
+1765134014770	125	1765134014769	anomaly=SPOOF;user=r00t;success=false;method=STOLEN_TOKEN;src=45.142.149.171;attempts=1;session=0s
+1765134014879	126	1765134014878	anomaly=SPOOF;user=r00t;success=false;method=PASSWORD;src=45.142.149.171;attempts=2;session=0s
+1765134015023	127	1765134015022	anomaly=SPOOF;user=r00t;success=false;method=PASSWORD;src=45.142.149.171;attempts=1;session=0s
+1765134015170	128	1765134015169	anomaly=SPOOF;user=admim;success=false;method=PASSWORD;src=45.142.149.171;attempts=2;session=0s
+1765134015292	129	1765134015291	anomaly=SPOOF;user=supp0rt;success=false;method=PASSWORD;src=45.142.149.171;attempts=1;session=0s
+1765134015373	130	1765134015372	anomaly=SPOOF;user=guest123;success=false;method=PASSWORD;src=45.142.149.171;attempts=1;session=0s
+1765134015495	131	1765134015493	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=10;session=0s
+1765134015629	132	1765134015628	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=23;session=0s
+1765134015698	133	1765134015697	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=29;session=0s
+1765134015812	134	1765134015810	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=42;session=0s
+1765134015938	135	1765134015936	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=63;session=0s
+1765134016058	136	1765134016057	anomaly=BRUTE;user=sysadmin;success=false;method=SSH_KEY;src=45.142.149.171;attempts=75;session=0s
+1765134016166	137	1765134016165	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=93;session=0s
+1765134016246	138	1765134016245	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=112;session=0s
+1765134016327	139	1765134016326	anomaly=BRUTE;user=sysadmin;success=false;method=SSH_KEY;src=45.142.149.171;attempts=123;session=0s
+1765134016477	140	1765134016476	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=140;session=0s
+1765134016565	141	1765134016563	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=160;session=0s
+1765134016715	142	1765134016713	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=173;session=0s
+1765134016773	143	1765134016772	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=189;session=0s
+1765134016921	144	1765134016920	anomaly=BRUTE;user=sysadmin;success=false;method=PASSWORD;src=45.142.149.171;attempts=210;session=0s
+1765134016988	145	1765134016987	anomaly=BRUTE;user=sysadmin;success=true;method=PASSWORD;src=45.142.149.171;attempts=217;session=195s
+1765134017087	146	1765134017086	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.170;attempts=1;session=4462s
+1765134017145	147	1765134017144	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.64;attempts=2;session=5026s
+1765134017214	148	1765134017213	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.237;attempts=2;session=2365s
+1765134017296	149	1765134017293	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.175;attempts=2;session=5038s
+1765134017368	150	1765134017367	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.34;attempts=1;session=3324s
+1765134017478	151	1765134017477	anomaly=NONE;user=system;success=true;method=MFA;src=192.168.1.222;attempts=1;session=5687s
+1765134017574	152	1765134017572	anomaly=NONE;user=analyst;success=true;method=PASSWORD;src=192.168.1.102;attempts=1;session=5032s
+1765134017724	153	1765134017721	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.182;attempts=2;session=5646s
+1765134017851	154	1765134017850	anomaly=NONE;user=guest;success=false;method=MFA;src=192.168.1.163;attempts=1;session=0s
+1765134017910	155	1765134017909	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.147;attempts=2;session=5760s
+1765134018057	156	1765134018056	anomaly=NONE;user=developer;success=false;method=PASSWORD;src=192.168.1.211;attempts=1;session=0s
+1765134018190	157	1765134018189	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.249;attempts=2;session=4772s
+1765134018246	158	1765134018245	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.155;attempts=2;session=4305s
+1765134018317	159	1765134018316	anomaly=NONE;user=operator;success=true;method=CERTIFICATE;src=192.168.1.67;attempts=2;session=2930s
+1765134018397	160	1765134018396	anomaly=SPOOF;user=guest123;success=false;method=PASSWORD;src=185.220.101.15;attempts=3;session=0s
+1765134018519	161	1765134018518	anomaly=SPOOF;user=r00t;success=false;method=PASSWORD;src=185.220.101.15;attempts=3;session=0s
+1765134018606	162	1765134018605	anomaly=SPOOF;user=supp0rt;success=false;method=PASSWORD;src=185.220.101.15;attempts=3;session=0s
+1765134018689	163	1765134018688	anomaly=SPOOF;user=r00t;success=false;method=PASSWORD;src=185.220.101.15;attempts=3;session=0s
+1765134018778	164	1765134018777	anomaly=SPOOF;user=adrnin;success=false;method=PASSWORD;src=185.220.101.15;attempts=1;session=0s
+1765134018890	165	1765134018889	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=14;session=0s
+1765134018952	166	1765134018951	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=31;session=0s
+1765134019012	167	1765134019011	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=52;session=0s
+1765134019092	168	1765134019091	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=59;session=0s
+1765134019234	169	1765134019233	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=70;session=0s
+1765134019370	170	1765134019368	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=93;session=0s
+1765134019476	171	1765134019475	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=117;session=0s
+1765134019617	172	1765134019616	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=128;session=0s
+1765134019732	173	1765134019732	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=146;session=0s
+1765134019820	174	1765134019820	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=158;session=0s
+1765134019968	175	1765134019967	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=173;session=0s
+1765134020034	176	1765134020034	anomaly=BRUTE;user=root;success=false;method=SSH_KEY;src=185.220.101.15;attempts=186;session=0s
+1765134020155	177	1765134020154	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=197;session=0s
+1765134020265	178	1765134020264	anomaly=BRUTE;user=root;success=false;method=PASSWORD;src=185.220.101.15;attempts=206;session=0s
+1765134020348	179	1765134020346	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.15;attempts=1;session=4562s
+1765134020424	180	1765134020422	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.140;attempts=1;session=4308s
+1765134020537	181	1765134020536	anomaly=NONE;user=operator;success=true;method=MFA;src=192.168.1.140;attempts=2;session=2933s
+1765134020602	182	1765134020601	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.92;attempts=2;session=5877s
+1765134020683	183	1765134020681	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.59;attempts=1;session=2454s
+1765134020770	184	1765134020769	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.248;attempts=1;session=3721s
+1765134020903	185	1765134020902	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.206;attempts=1;session=3289s
+1765134020985	186	1765134020984	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.191;attempts=2;session=3104s
+1765134021129	187	1765134021128	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.219;attempts=1;session=788s
+1765134021198	188	1765134021196	anomaly=NONE;user=system;success=true;method=TOKEN;src=192.168.1.20;attempts=2;session=2276s
+1765134021324	189	1765134021323	anomaly=NONE;user=operator;success=true;method=TOKEN;src=192.168.1.143;attempts=1;session=2657s
+1765134021462	190	1765134021460	anomaly=NONE;user=guest;success=true;method=MFA;src=192.168.1.145;attempts=2;session=3762s
+1765134021529	191	1765134021528	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.228;attempts=2;session=3383s
+1765134021669	192	1765134021667	anomaly=NONE;user=developer;success=true;method=CERTIFICATE;src=192.168.1.69;attempts=2;session=1236s
+1765134021767	193	1765134021766	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.166;attempts=1;session=5253s
+1765134021821	194	1765134021820	anomaly=NONE;user=analyst;success=false;method=PASSWORD;src=192.168.1.28;attempts=3;session=0s
+1765134021956	195	1765134021955	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.101;attempts=2;session=857s
+1765134022050	196	1765134022049	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.28;attempts=1;session=664s
+1765134022154	197	1765134022153	anomaly=NONE;user=system;success=false;method=PASSWORD;src=192.168.1.24;attempts=2;session=0s
+1765134022306	198	1765134022305	anomaly=NONE;user=developer;success=false;method=PASSWORD;src=192.168.1.154;attempts=1;session=0s
+1765134022456	199	1765134022454	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.235;attempts=2;session=1009s
+1765134022512	200	1765134022511	anomaly=NONE;user=admin;success=true;method=TOKEN;src=192.168.1.165;attempts=2;session=5209s
+1765134022657	201	1765134022656	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.245;attempts=1;session=3869s
+1765134022801	202	1765134022799	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.66;attempts=1;session=3060s
+1765134022899	203	1765134022898	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.118;attempts=1;session=4819s
+1765134023014	204	1765134023013	anomaly=NONE;user=analyst;success=true;method=TOKEN;src=192.168.1.36;attempts=1;session=1313s
+1765134023116	205	1765134023115	anomaly=NONE;user=operator;success=true;method=MFA;src=192.168.1.237;attempts=1;session=1182s
+1765134023253	206	1765134023252	anomaly=NONE;user=analyst;success=true;method=MFA;src=192.168.1.223;attempts=1;session=1669s
+1765134023371	207	1765134023370	anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.34;attempts=2;session=3279s
+1765134023505	208	1765134023504	anomaly=NONE;user=system;success=true;method=MFA;src=192.168.1.197;attempts=1;session=506s
+1765134023585	209	1765134023583	anomaly=NONE;user=developer;success=true;method=PASSWORD;src=192.168.1.229;attempts=1;session=5162s
+1765134024254	210	1765134024253	anomaly=NONE;user=system;success=true;method=PASSWORD;src=192.168.1.122;attempts=1;session=4849s
+1765134024961	211	1765134024961	anomaly=NONE;user=operator;success=true;method=PASSWORD;src=192.168.1.249;attempts=2;session=2552s
+1765134025657	212	1765134025655	anomaly=NONE;user=guest;success=true;method=MFA;src=192.168.1.244;attempts=1;session=3502s
+1765134026303	213	1765134026303	anomaly=NONE;user=admin;success=true;method=PASSWORD;src=192.168.1.214;attempts=2;session=2240s
+1765134027027	214	1765134027025	anomaly=NONE;user=developer;success=true;method=TOKEN;src=192.168.1.243;attempts=1;session=5861s
+1765134027649	215	1765134027648	anomaly=NONE;user=guest;success=true;method=TOKEN;src=192.168.1.15;attempts=1;session=4574s
+1765134028414	216	1765134028413	anomaly=NONE;user=admin;success=true;method=CERTIFICATE;src=192.168.1.211;attempts=1;session=1093s
