@@ -4,8 +4,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/**
- * Controller for STGen-style Publisher/Subscriber Architecture
+/**Controller for STGen-style Publisher/Subscriber Architecture
  * Manages sensors (publishers), server (broker), and clients (subscribers)
  */
 public class controller {
@@ -48,9 +47,9 @@ public class controller {
         System.out.println("[controller] Simulation will run for " + simTimeSeconds + " seconds");
     }
 
-    /**
-     * Start sensor publishers
-     */
+
+
+    //Start sensor publishers
     private void startSensors() {
         System.out.println("\n--- Starting Sensors (Publishers) ---");
 
@@ -73,9 +72,9 @@ public class controller {
         System.out.println("[controller] Started " + sensorRunners.size() + " sensors");
     }
 
-    /**
-     * Start subscriber clients (like STGen's ./STGen_Client)
-     */
+
+
+
     private void startClients() {
         System.out.println("\n--- Starting Clients (Subscribers) ---");
 
@@ -120,9 +119,9 @@ public class controller {
         System.out.println("[controller] Started " + clients.size() + " subscriber clients");
     }
 
-    /**
-     * Stop all components
-     */
+
+
+
     public void stopAll() {
         System.out.println("\n=== Stopping STGen Pub/Sub System ===");
 
@@ -159,9 +158,9 @@ public class controller {
         System.out.println("\n[controller] All components stopped");
     }
 
-    /**
-     * Main entry point
-     */
+
+
+
     public static void main(String[] args) {
         int runtime = 20; // default seconds
         if (args.length > 0) {
