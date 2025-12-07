@@ -6,27 +6,17 @@ import java.time.Instant;
 import java.util.Random;
 import java.util.concurrent.atomic.AtomicInteger;
 
-
-
-
-
-
 // Interface for sensors
 public interface sensors {
     String readData();
 }
 
-
-
-
-
-
 /**
  * Network Traffic Sensor with Realistic Attack Patterns
- * Implements burst attacks, quiet periods, and temporal clustering
+ * HIGH ATTACK FREQUENCY VERSION FOR TESTING
  */
 class NetworkTrafficSensor implements sensors {
-    private Random rand = new Random();
+    private final Random rand = new Random();
 
     // Attack state management
     private AttackState attackState = AttackState.QUIET;
@@ -36,15 +26,23 @@ class NetworkTrafficSensor implements sensors {
     private String attackSourceIp = "";
 
     enum AttackState {
-        QUIET,              // Normal traffic (20-50 events)
-        ATTACK_BUILDUP,     // Gradual increase (5-10 events)
-        ATTACK_PEAK,        // Full attack (10-40 events)
-        ATTACK_COOLDOWN     // Gradual decrease (5-10 events)
+        QUIET,              // Normal traffic (5-10 events)
+        ATTACK_BUILDUP,     // Gradual increase (3-5 events)
+        ATTACK_PEAK,        // Full attack (8-15 events)
+        ATTACK_COOLDOWN     // Gradual decrease (3-5 events)
+    }
+
+    NetworkTrafficSensor() {
+        // Start with short quiet period
+        this.attackState = AttackState.QUIET;
+        this.stateDuration = 3 + rand.nextInt(5);  // 3-8 events only
+        this.stateCounter = 0;
+        System.out.println("[NetworkTraffic] Initialized - First attack in " + stateDuration + " events");
     }
 
     @Override
-    public String readData() {
-        // State machine for realistic attack patterns
+    public synchronized String readData() {
+        // Advance state if needed
         if (stateCounter >= stateDuration) {
             transitionState();
         }
@@ -57,13 +55,13 @@ class NetworkTrafficSensor implements sensors {
         String remoteIp, protocol;
         int port;
 
-        if (anomaly.equals("NONE")) {
-            // NORMAL - Based on CIC-IDS2017, CICIOT2023
-            packetCount = 2 + rand.nextInt(298);
-            uploadKbps = 10 + rand.nextInt(490);
-            downloadKbps = 50 + rand.nextInt(1950);
-            packetLossPct = rand.nextInt(3);
-            latencyMs = 5 + rand.nextInt(95);
+        if ("NONE".equals(anomaly)) {
+            // NORMAL
+            packetCount = 20 + rand.nextInt(31);
+            uploadKbps = 10 + rand.nextInt(91);
+            downloadKbps = 50 + rand.nextInt(451);
+            packetLossPct = rand.nextInt(2);
+            latencyMs = 5 + rand.nextInt(46);
 
             remoteIp = rand.nextBoolean() ?
                     "192.168." + rand.nextInt(256) + "." + rand.nextInt(256) :
@@ -83,25 +81,21 @@ class NetworkTrafficSensor implements sensors {
                 port = 0;
             }
         } else {
-            // Apply intensity modifier based on state
+            // ATTACK - Apply intensity modifier
             double intensityModifier = getIntensityModifier();
 
             switch (anomaly) {
                 case "DDOS":
-                    // Scale attack intensity based on phase
-                    int basePackets = 1000 + rand.nextInt(99000);
-                    packetCount = (int)(basePackets * intensityModifier);
-                    uploadKbps = (int)((5000 + rand.nextInt(45000)) * intensityModifier);
-                    downloadKbps = (int)((8000 + rand.nextInt(72000)) * intensityModifier);
-                    packetLossPct = (int)((15 + rand.nextInt(45)) * intensityModifier);
-                    latencyMs = (int)((200 + rand.nextInt(4800)) * intensityModifier);
+                    int basePackets = 1000 + rand.nextInt(9000);
+                    packetCount = (int) Math.min(basePackets * intensityModifier, 20000);
+                    uploadKbps = (int) Math.min((5000 + rand.nextInt(15000)) * intensityModifier, 50000);
+                    downloadKbps = (int) Math.min((8000 + rand.nextInt(22000)) * intensityModifier, 60000);
+                    packetLossPct = (int) Math.min((15 + rand.nextInt(45)) * intensityModifier, 90);
+                    latencyMs = (int) Math.min((200 + rand.nextInt(1800)) * intensityModifier, 2500);
 
-                    // Keep same attacker IP during burst
                     if (attackSourceIp.isEmpty()) {
-                        attackSourceIp = (rand.nextInt(223) + 1) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256);
+                        attackSourceIp = (rand.nextInt(223) + 1) + "." + rand.nextInt(256) + "." +
+                                rand.nextInt(256) + "." + rand.nextInt(256);
                     }
                     remoteIp = attackSourceIp;
 
@@ -111,11 +105,11 @@ class NetworkTrafficSensor implements sensors {
                     break;
 
                 case "MITM":
-                    packetCount = (int)((50 + rand.nextInt(450)) * intensityModifier);
-                    uploadKbps = (int)((100 + rand.nextInt(900)) * intensityModifier);
-                    downloadKbps = (int)((200 + rand.nextInt(1800)) * intensityModifier);
-                    packetLossPct = (int)((3 + rand.nextInt(7)) * Math.min(intensityModifier, 1.5));
-                    latencyMs = (int)((100 + rand.nextInt(400)) * intensityModifier);
+                    packetCount = (int) Math.min((50 + rand.nextInt(450)) * intensityModifier, 2000);
+                    uploadKbps = (int) Math.min((100 + rand.nextInt(900)) * intensityModifier, 5000);
+                    downloadKbps = (int) Math.min((200 + rand.nextInt(1800)) * intensityModifier, 8000);
+                    packetLossPct = (int) Math.min((3 + rand.nextInt(7)) * Math.min(intensityModifier, 1.5), 20);
+                    latencyMs = (int) Math.min((100 + rand.nextInt(400)) * intensityModifier, 1500);
 
                     if (attackSourceIp.isEmpty()) {
                         attackSourceIp = "203.0.113." + rand.nextInt(256);
@@ -128,8 +122,8 @@ class NetworkTrafficSensor implements sensors {
                     break;
 
                 case "EXFIL":
-                    packetCount = (int)((100 + rand.nextInt(4900)) * intensityModifier);
-                    uploadKbps = (int)((2000 + rand.nextInt(18000)) * intensityModifier);
+                    packetCount = (int) Math.min((100 + rand.nextInt(4900)) * intensityModifier, 10000);
+                    uploadKbps = (int) Math.min((2000 + rand.nextInt(18000)) * intensityModifier, 30000);
                     downloadKbps = 50 + rand.nextInt(450);
                     packetLossPct = rand.nextInt(3);
                     latencyMs = 20 + rand.nextInt(130);
@@ -169,41 +163,39 @@ class NetworkTrafficSensor implements sensors {
 
         switch (attackState) {
             case QUIET:
-                // Transition: QUIET → ATTACK_BUILDUP (10% chance) or stay QUIET
-                if (rand.nextInt(100) < 10) {
+                // HIGH ATTACK PROBABILITY: 60% chance!
+                if (rand.nextInt(100) < 60) {
                     attackState = AttackState.ATTACK_BUILDUP;
-                    stateDuration = 5 + rand.nextInt(5); // 5-10 events
+                    stateDuration = 3 + rand.nextInt(3); // 3-5 events
                     currentAttackType = pickAttackType();
-                    attackSourceIp = ""; // Reset for new attack
-                    System.out.println("[NetworkTraffic] ATTACK STARTING: " + currentAttackType);
+                    attackSourceIp = "";
+                    System.out.println("[NetworkTraffic] 🔴 ATTACK STARTING: " + currentAttackType);
                 } else {
                     attackState = AttackState.QUIET;
-                    stateDuration = 20 + rand.nextInt(30); // 20-50 normal events
+                    stateDuration = 5 + rand.nextInt(6); // 5-10 normal events
                     currentAttackType = "NONE";
+                    attackSourceIp = "";
                 }
                 break;
 
             case ATTACK_BUILDUP:
-                // Transition: BUILDUP → PEAK
                 attackState = AttackState.ATTACK_PEAK;
-                stateDuration = 10 + rand.nextInt(30); // 10-40 events
-                System.out.println("[NetworkTraffic] ATTACK PEAK: " + currentAttackType + " (" + stateDuration + " events)");
+                stateDuration = 8 + rand.nextInt(8); // 8-15 events
+                System.out.println("[NetworkTraffic] 🔴🔴 ATTACK PEAK: " + currentAttackType + " (" + stateDuration + " events)");
                 break;
 
             case ATTACK_PEAK:
-                // Transition: PEAK → COOLDOWN
                 attackState = AttackState.ATTACK_COOLDOWN;
-                stateDuration = 5 + rand.nextInt(5); // 5-10 events
-                System.out.println("[NetworkTraffic] ATTACK COOLDOWN: " + currentAttackType);
+                stateDuration = 3 + rand.nextInt(3); // 3-5 events
+                System.out.println("[NetworkTraffic] 🟡 ATTACK COOLDOWN: " + currentAttackType);
                 break;
 
             case ATTACK_COOLDOWN:
-                // Transition: COOLDOWN → QUIET
                 attackState = AttackState.QUIET;
-                stateDuration = 20 + rand.nextInt(30);
+                stateDuration = 5 + rand.nextInt(6); // 5-10 events
                 currentAttackType = "NONE";
                 attackSourceIp = "";
-                System.out.println("[NetworkTraffic] ATTACK ENDED - Returning to normal");
+                System.out.println("[NetworkTraffic] ✅ ATTACK ENDED - Returning to normal");
                 break;
         }
     }
@@ -222,16 +214,14 @@ class NetworkTrafficSensor implements sensors {
     }
 
     private double getIntensityModifier() {
+        if (stateDuration <= 0) return 1.0;
         switch (attackState) {
             case ATTACK_BUILDUP:
-                // Gradual increase: 0.3 → 0.8
-                return 0.3 + (stateCounter / (double)stateDuration) * 0.5;
+                return 0.3 + (stateCounter / (double) stateDuration) * 0.5;
             case ATTACK_PEAK:
-                // Full intensity: 0.8 → 1.0
-                return 0.8 + (rand.nextDouble() * 0.2);
+                return 0.9 + (rand.nextDouble() * 0.1);
             case ATTACK_COOLDOWN:
-                // Gradual decrease: 0.8 → 0.3
-                return 0.8 - (stateCounter / (double)stateDuration) * 0.5;
+                return 0.8 - (stateCounter / (double) stateDuration) * 0.5;
             default:
                 return 1.0;
         }
@@ -240,27 +230,20 @@ class NetworkTrafficSensor implements sensors {
     private String pickAttackType() {
         int x = rand.nextInt(100);
         if (x < 50) return "DDOS";
-        if (x < 75) return "MITM";
+        if (x < 80) return "MITM";
         return "EXFIL";
     }
 }
 
-
-
-
-
-
-
 /**
  * Authentication Sensor with Realistic Attack Patterns
- * Implements reconnaissance, brute force bursts, and temporal clustering
+ * HIGH ATTACK FREQUENCY VERSION FOR TESTING
  */
 class AuthenticationSensor implements sensors {
-    private Random rand = new Random();
-    private String[] normalUsers = {"admin", "guest", "analyst", "operator", "developer", "system"};
-    private String[] adminTargets = {"admin", "root", "administrator", "sysadmin"};
+    private final Random rand = new Random();
+    private final String[] normalUsers = {"admin", "guest", "analyst", "operator", "developer", "system"};
+    private final String[] adminTargets = {"admin", "root", "administrator", "sysadmin"};
 
-    // Attack scenario management
     private ScenarioType currentScenario = ScenarioType.QUIET_PERIOD;
     private int scenarioStep = 0;
     private int scenarioDuration = 0;
@@ -269,16 +252,22 @@ class AuthenticationSensor implements sensors {
     private int bruteForceAttempts = 0;
 
     enum ScenarioType {
-        QUIET_PERIOD,       // Normal traffic (20-50 events)
-        RECONNAISSANCE,     // Probe/Spoof (3-8 events)
-        BRUTE_FORCE,        // Sustained attack (15-50 events)
-        REPLAY_ATTACK,      // Token replay (5-15 events)
-        POST_ATTACK_QUIET   // After attack cooldown (10-20 events)
+        QUIET_PERIOD,
+        RECONNAISSANCE,
+        BRUTE_FORCE,
+        REPLAY_ATTACK,
+        POST_ATTACK_QUIET
+    }
+
+    AuthenticationSensor() {
+        this.currentScenario = ScenarioType.QUIET_PERIOD;
+        this.scenarioDuration = 3 + rand.nextInt(5); // 3-8 events only
+        this.scenarioStep = 0;
+        System.out.println("[AuthSensor] Initialized - First attack in " + scenarioDuration + " events");
     }
 
     @Override
-    public String readData() {
-        // Check if scenario complete
+    public synchronized String readData() {
         if (scenarioStep >= scenarioDuration) {
             transitionScenario();
         }
@@ -286,14 +275,12 @@ class AuthenticationSensor implements sensors {
         String anomaly = getCurrentAnomaly();
         scenarioStep++;
 
-        // Generate data based on scenario
         String user, method, sourceIp;
         boolean success;
         int attemptCount;
         long sessionDuration;
 
-        if (anomaly.equals("NONE")) {
-            // NORMAL - Based on LANL, enterprise patterns
+        if ("NONE".equals(anomaly)) {
             user = normalUsers[rand.nextInt(normalUsers.length)];
 
             int methodRoll = rand.nextInt(100);
@@ -303,20 +290,17 @@ class AuthenticationSensor implements sensors {
             else method = "CERTIFICATE";
 
             sourceIp = "192.168.1." + (rand.nextInt(240) + 10);
-            success = rand.nextInt(100) < 90;
+            success = rand.nextInt(100) < 92;
             attemptCount = success ? (1 + rand.nextInt(2)) : (1 + rand.nextInt(3));
-            sessionDuration = success ? (300 + rand.nextInt(6900)) : 0;
+            sessionDuration = success ? (300 + rand.nextInt(5700)) : 0;
 
         } else {
             switch (anomaly) {
                 case "SPOOF":
-                    // Reconnaissance phase
-                    String[] spoofedNames = {"admim", "adrnin", "administrat0r", "r00t",
-                            "supp0rt", "sysop", "guest123"};
+                    String[] spoofedNames = {"admim", "adrnin", "administrat0r", "r00t", "supp0rt", "sysop", "guest123"};
                     user = spoofedNames[rand.nextInt(spoofedNames.length)];
                     method = rand.nextInt(10) < 7 ? "PASSWORD" : "STOLEN_TOKEN";
 
-                    // Keep same attacker IP during scenario
                     if (attackerIp.isEmpty()) {
                         String[] spoofIps = {
                                 "185.220.101." + rand.nextInt(256),
@@ -327,34 +311,29 @@ class AuthenticationSensor implements sensors {
                     }
                     sourceIp = attackerIp;
 
-                    success = rand.nextInt(100) < 20; // 20% success during recon
+                    success = rand.nextInt(100) < 20;
                     attemptCount = 1 + rand.nextInt(3);
                     sessionDuration = success ? (10 + rand.nextInt(590)) : 0;
                     break;
 
                 case "BRUTE":
-                    // Sustained brute force attack
                     if (targetUser.isEmpty()) {
                         targetUser = adminTargets[rand.nextInt(adminTargets.length)];
                     }
                     user = targetUser;
                     method = rand.nextInt(10) < 9 ? "PASSWORD" : "SSH_KEY";
 
-                    // Same attacker IP throughout burst
                     if (attackerIp.isEmpty()) {
-                        attackerIp = (rand.nextInt(223) + 1) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256);
+                        attackerIp = (rand.nextInt(223) + 1) + "." + rand.nextInt(256) + "." +
+                                rand.nextInt(256) + "." + rand.nextInt(256);
                     }
                     sourceIp = attackerIp;
 
-                    // Incremental attempts counter (realistic brute force)
-                    bruteForceAttempts += (10 + rand.nextInt(50));
+                    int increment = 5 + rand.nextInt(20);
+                    bruteForceAttempts = Math.min(bruteForceAttempts + increment, 2000);
                     attemptCount = bruteForceAttempts;
 
-                    // 95% fail, but 5% chance of eventual success
-                    if (scenarioStep >= scenarioDuration - 2 && rand.nextInt(100) < 5) {
+                    if (scenarioStep >= scenarioDuration - 1 && rand.nextInt(100) < 5) {
                         success = true;
                         sessionDuration = 10 + rand.nextInt(290);
                     } else {
@@ -364,21 +343,17 @@ class AuthenticationSensor implements sensors {
                     break;
 
                 case "REPLAY":
-                    // Token replay attack
                     user = normalUsers[rand.nextInt(normalUsers.length)];
                     String[] replayMethods = {"OLD_TOKEN", "STOLEN_SESSION", "COOKIE_REPLAY"};
                     method = replayMethods[rand.nextInt(replayMethods.length)];
 
-                    // Different IP from original login
                     if (attackerIp.isEmpty()) {
-                        attackerIp = (rand.nextInt(223) + 1) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256) + "." +
-                                rand.nextInt(256);
+                        attackerIp = (rand.nextInt(223) + 1) + "." + rand.nextInt(256) + "." +
+                                rand.nextInt(256) + "." + rand.nextInt(256);
                     }
                     sourceIp = attackerIp;
 
-                    success = rand.nextInt(100) < 60; // 60% success if token valid
+                    success = rand.nextInt(100) < 60;
                     attemptCount = 1 + rand.nextInt(2);
                     sessionDuration = success ? rand.nextInt(300) : -1;
                     break;
@@ -404,49 +379,46 @@ class AuthenticationSensor implements sensors {
 
         switch (currentScenario) {
             case QUIET_PERIOD:
-                // Transition: QUIET → RECONNAISSANCE (15%) or stay QUIET
-                if (rand.nextInt(100) < 15) {
+                // HIGH ATTACK PROBABILITY: 60% chance!
+                if (rand.nextInt(100) < 60) {
                     currentScenario = ScenarioType.RECONNAISSANCE;
-                    scenarioDuration = 3 + rand.nextInt(5); // 3-8 recon attempts
+                    scenarioDuration = 3 + rand.nextInt(4); // 3-6 recon attempts
                     attackerIp = "";
                     targetUser = "";
                     bruteForceAttempts = 0;
-                    System.out.println("[AuthSensor] RECONNAISSANCE STARTING (" + scenarioDuration + " probes)");
+                    System.out.println("[AuthSensor] 🔍 RECONNAISSANCE STARTING (" + scenarioDuration + " probes)");
                 } else {
                     currentScenario = ScenarioType.QUIET_PERIOD;
-                    scenarioDuration = 20 + rand.nextInt(30); // 20-50 normal
+                    scenarioDuration = 5 + rand.nextInt(6); // 5-10 normal
                 }
                 break;
 
             case RECONNAISSANCE:
-                // Transition: RECON → BRUTE_FORCE (70%) or REPLAY (30%)
                 if (rand.nextInt(100) < 70) {
                     currentScenario = ScenarioType.BRUTE_FORCE;
-                    scenarioDuration = 15 + rand.nextInt(35); // 15-50 brute attempts
-                    System.out.println("[AuthSensor] BRUTE FORCE ATTACK (" + scenarioDuration + " attempts)");
+                    scenarioDuration = 10 + rand.nextInt(11); // 10-20 brute attempts
+                    System.out.println("[AuthSensor] 🔴 BRUTE FORCE ATTACK (" + scenarioDuration + " attempts)");
                 } else {
                     currentScenario = ScenarioType.REPLAY_ATTACK;
-                    scenarioDuration = 5 + rand.nextInt(10); // 5-15 replay attempts
-                    System.out.println("[AuthSensor] REPLAY ATTACK (" + scenarioDuration + " attempts)");
+                    scenarioDuration = 5 + rand.nextInt(6); // 5-10 replay attempts
+                    System.out.println("[AuthSensor] 🔴 REPLAY ATTACK (" + scenarioDuration + " attempts)");
                 }
                 break;
 
             case BRUTE_FORCE:
             case REPLAY_ATTACK:
-                // Transition: ATTACK → POST_ATTACK_QUIET
                 currentScenario = ScenarioType.POST_ATTACK_QUIET;
-                scenarioDuration = 10 + rand.nextInt(10); // 10-20 quiet
+                scenarioDuration = 5 + rand.nextInt(6); // 5-10 quiet
                 attackerIp = "";
                 targetUser = "";
                 bruteForceAttempts = 0;
-                System.out.println("[AuthSensor] ATTACK ENDED - Cooldown period");
+                System.out.println("[AuthSensor] ✅ ATTACK ENDED - Cooldown period");
                 break;
 
             case POST_ATTACK_QUIET:
-                // Transition: POST_ATTACK → QUIET
                 currentScenario = ScenarioType.QUIET_PERIOD;
-                scenarioDuration = 20 + rand.nextInt(30);
-                System.out.println("[AuthSensor] Returning to normal operation");
+                scenarioDuration = 5 + rand.nextInt(6); // 5-10 events
+                System.out.println("[AuthSensor] ✅ Returning to normal operation");
                 break;
         }
     }
@@ -468,15 +440,7 @@ class AuthenticationSensor implements sensors {
     }
 }
 
-
-
-
-
-
-/**
- * Burst-Aware SensorRunner
- * Adjusts polling rate based on attack detection
- */
+// SensorRunner - NO CHANGES NEEDED
 class SensorRunner implements Runnable {
     private final String sensorName;
     private final sensors sensor;
@@ -487,7 +451,6 @@ class SensorRunner implements Runnable {
     private final AtomicInteger seq;
     private final Random rand = new Random();
 
-    // Burst detection
     private int consecutiveAttacks = 0;
     private boolean inBurstMode = false;
 
@@ -554,7 +517,7 @@ class SensorRunner implements Runnable {
     }
 
     private boolean isAttack(String payload) {
-        return !payload.contains("anomaly=NONE");
+        return payload != null && !payload.contains("anomaly=NONE");
     }
 
     @Override
@@ -567,7 +530,6 @@ class SensorRunner implements Runnable {
                 String payload = sensor.readData();
                 String msg = makeMessage(s, payload);
 
-                // Detect burst patterns
                 if (isAttack(payload)) {
                     consecutiveAttacks++;
                     if (consecutiveAttacks >= 3 && !inBurstMode) {
@@ -584,10 +546,8 @@ class SensorRunner implements Runnable {
                     }
                 }
 
-                // Log locally
                 logLocal(String.format("%d\t%d\t%s", Instant.now().toEpochMilli(), s, payload));
 
-                // Send to server
                 try (Socket socket = new Socket(serverHost, serverPort);
                      PrintWriter out = new PrintWriter(socket.getOutputStream(), true)) {
                     out.println(msg);
@@ -595,22 +555,19 @@ class SensorRunner implements Runnable {
                     System.err.println("[SensorRunner] Failed to send: " + sendEx.getMessage());
                 }
 
-                // Adaptive sleep timing
                 int sleepTime;
                 if (inBurstMode) {
-                    // Burst mode: very fast (50-150ms) - 7-20 events/sec
                     sleepTime = 50 + rand.nextInt(100);
                 } else if (isAttack(payload)) {
-                    // Single attack: medium speed (200-400ms)
                     sleepTime = 200 + rand.nextInt(200);
                 } else {
-                    // Normal: base speed with variation
-                    sleepTime = baseIntervalMs + rand.nextInt(200) - 100;
+                    sleepTime = Math.max(50, baseIntervalMs + rand.nextInt(201) - 100);
                 }
 
                 Thread.sleep(sleepTime);
 
             } catch (InterruptedException ie) {
+                Thread.currentThread().interrupt();
                 break;
             } catch (Exception e) {
                 System.err.println("[SensorRunner] Error: " + e.getMessage());
