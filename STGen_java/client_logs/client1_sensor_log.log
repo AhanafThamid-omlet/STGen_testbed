@@ -226,3 +226,414 @@
 1765028314835	SENSOR,network_sensor_1,128,1765028314835,anomaly=EXFIL;pkt=1824;up=5322;down=132;loss=0;lat=103;ip=185.220.101.1;proto=HTTPS;port=3389
 1765028315235	SENSOR,auth_sensor_1,93,1765028315235,anomaly=NONE;user=guest;success=true;method=PASSWORD;src=192.168.1.89;attempts=2;session=3015s
 1765028315339	SENSOR,network_sensor_1,129,1765028315339,anomaly=NONE;pkt=287;up=190;down=773;loss=1;lat=87;ip=192.168.213.254;proto=UDP;port=5683
+1765087552074	SENSOR,network_sensor_1,130,1765087550463,anomaly=NONE;	pkt=237;	up=448;	down=1654;	loss=0;	lat=51;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765087552075	SENSOR,network_sensor_1,131,1765087551012,anomaly=NONE;	pkt=104;	up=300;	down=285;	loss=1;	lat=74;	ip=8.8.8.8;	proto=TCP;	port=443
+1765087552075	SENSOR,network_sensor_1,132,1765087551612,anomaly=NONE;	pkt=51;	up=292;	down=969;	loss=1;	lat=59;	ip=8.8.8.8;	proto=TCP;	port=25
+1765087552075	ACK|SUBSCRIBED|network_sensor_1
+1765087552075	SENSOR,auth_sensor_1,94,1765087550463,anomaly=NONE;	user=analyst;	success=true;	method=CERTIFICATE;	src=192.168.1.67;	attempts=1;	session=2693s
+1765087552075	SENSOR,auth_sensor_1,95,1765087551130,anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.88;	attempts=1;	session=7062s
+1765087552075	SENSOR,auth_sensor_1,96,1765087551799,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.65;	attempts=2;	session=985s
+1765087552076	ACK|SUBSCRIBED|auth_sensor_1
+1765087552097	SENSOR,network_sensor_1,133,1765087552094,anomaly=NONE;	pkt=289;	up=227;	down=1754;	loss=0;	lat=12;	ip=8.8.8.8;	proto=TCP;	port=443
+1765087552580	SENSOR,auth_sensor_1,97,1765087552578,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.136;	attempts=1;	session=6664s
+1765087552596	SENSOR,network_sensor_1,134,1765087552594,anomaly=NONE;	pkt=67;	up=445;	down=301;	loss=2;	lat=58;	ip=192.168.95.18;	proto=TCP;	port=80
+1765087553060	SENSOR,network_sensor_1,135,1765087553058,anomaly=NONE;	pkt=208;	up=46;	down=495;	loss=2;	lat=41;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765087553377	SENSOR,auth_sensor_1,98,1765087553375,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.25;	attempts=2;	session=2154s
+1765087553579	SENSOR,network_sensor_1,136,1765087553576,anomaly=NONE;	pkt=212;	up=343;	down=361;	loss=1;	lat=95;	ip=192.168.229.80;	proto=TCP;	port=8080
+1765087554048	SENSOR,auth_sensor_1,99,1765087554046,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.167;	attempts=1;	session=375s
+1765087554168	SENSOR,network_sensor_1,137,1765087554166,anomaly=NONE;	pkt=68;	up=487;	down=148;	loss=1;	lat=64;	ip=8.8.8.8;	proto=UDP;	port=161
+1765087554713	SENSOR,network_sensor_1,138,1765087554710,anomaly=NONE;	pkt=210;	up=355;	down=1615;	loss=2;	lat=20;	ip=192.168.243.253;	proto=UDP;	port=53
+1765087554823	SENSOR,auth_sensor_1,100,1765087554821,anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.168;	attempts=2;	session=6747s
+1765087555188	SENSOR,network_sensor_1,139,1765087555186,anomaly=NONE;	pkt=293;	up=151;	down=1844;	loss=2;	lat=41;	ip=192.168.242.119;	proto=TCP;	port=22
+1765087555602	SENSOR,auth_sensor_1,101,1765087555600,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.248;	attempts=2;	session=6925s
+1765087555606	SENSOR,network_sensor_1,140,1765087555604,anomaly=NONE;	pkt=290;	up=303;	down=1352;	loss=0;	lat=55;	ip=8.8.8.8;	proto=UDP;	port=161
+1765087556181	SENSOR,network_sensor_1,141,1765087556179,anomaly=NONE;	pkt=288;	up=333;	down=1602;	loss=2;	lat=62;	ip=192.168.144.133;	proto=TCP;	port=21
+1765087556302	SENSOR,auth_sensor_1,102,1765087556300,anomaly=NONE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.89;	attempts=1;	session=0s
+1765087556714	SENSOR,network_sensor_1,142,1765087556712,anomaly=NONE;	pkt=12;	up=21;	down=380;	loss=0;	lat=67;	ip=8.8.8.8;	proto=TCP;	port=110
+1765087556958	SENSOR,auth_sensor_1,103,1765087556956,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.152;	attempts=2;	session=3465s
+1765087557201	SENSOR,network_sensor_1,143,1765087557199,anomaly=NONE;	pkt=296;	up=101;	down=684;	loss=1;	lat=38;	ip=192.168.216.220;	proto=TCP;	port=22
+1765087557578	SENSOR,auth_sensor_1,104,1765087557575,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.31;	attempts=1;	session=6623s
+1765087557717	SENSOR,network_sensor_1,144,1765087557714,anomaly=NONE;	pkt=169;	up=288;	down=1761;	loss=2;	lat=25;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087558221	SENSOR,auth_sensor_1,105,1765087558219,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.171;	attempts=2;	session=3407s
+1765087558255	SENSOR,network_sensor_1,145,1765087558252,anomaly=NONE;	pkt=184;	up=408;	down=804;	loss=2;	lat=5;	ip=192.168.116.58;	proto=TCP;	port=22
+1765087558835	SENSOR,network_sensor_1,146,1765087558833,anomaly=NONE;	pkt=280;	up=408;	down=117;	loss=2;	lat=81;	ip=8.8.8.8;	proto=UDP;	port=1883
+1765087558847	SENSOR,auth_sensor_1,106,1765087558845,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.153;	attempts=2;	session=1949s
+1765087559278	SENSOR,network_sensor_1,147,1765087559277,anomaly=NONE;	pkt=23;	up=357;	down=500;	loss=2;	lat=36;	ip=8.8.8.8;	proto=TCP;	port=80
+1765087559619	SENSOR,auth_sensor_1,107,1765087559617,anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.11;	attempts=2;	session=0s
+1765087559837	SENSOR,network_sensor_1,148,1765087559835,anomaly=NONE;	pkt=30;	up=466;	down=1774;	loss=2;	lat=90;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087560230	SENSOR,auth_sensor_1,108,1765087560228,anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.224;	attempts=2;	session=2209s
+1765087560313	SENSOR,network_sensor_1,149,1765087560311,anomaly=NONE;	pkt=236;	up=182;	down=649;	loss=0;	lat=18;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087560819	SENSOR,network_sensor_1,150,1765087560817,anomaly=NONE;	pkt=102;	up=427;	down=89;	loss=2;	lat=26;	ip=192.168.42.146;	proto=TCP;	port=21
+1765087560877	SENSOR,auth_sensor_1,109,1765087560875,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.210;	attempts=2;	session=4887s
+1765087561278	SENSOR,network_sensor_1,151,1765087561276,anomaly=NONE;	pkt=23;	up=95;	down=1236;	loss=0;	lat=75;	ip=192.168.90.19;	proto=ICMP;	port=0
+1765087561548	SENSOR,auth_sensor_1,110,1765087561547,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.136;	attempts=2;	session=6197s
+1765087561787	SENSOR,network_sensor_1,152,1765087561785,anomaly=NONE;	pkt=123;	up=125;	down=752;	loss=1;	lat=66;	ip=8.8.8.8;	proto=TCP;	port=443
+1765087562246	SENSOR,network_sensor_1,153,1765087562244,anomaly=NONE;	pkt=214;	up=371;	down=1191;	loss=0;	lat=32;	ip=192.168.44.30;	proto=TCP;	port=21
+1765087562334	SENSOR,auth_sensor_1,111,1765087562332,anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.233;	attempts=1;	session=6710s
+1765087562666	SENSOR,network_sensor_1,154,1765087562663,anomaly=NONE;	pkt=45;	up=496;	down=1509;	loss=1;	lat=44;	ip=192.168.207.179;	proto=TCP;	port=443
+1765087563036	SENSOR,auth_sensor_1,112,1765087563034,anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.209;	attempts=1;	session=1358s
+1765087563224	SENSOR,network_sensor_1,155,1765087563222,anomaly=NONE;	pkt=157;	up=351;	down=1615;	loss=0;	lat=65;	ip=192.168.162.112;	proto=UDP;	port=161
+1765087563644	SENSOR,auth_sensor_1,113,1765087563642,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.186;	attempts=1;	session=687s
+1765087563728	SENSOR,network_sensor_1,156,1765087563726,anomaly=NONE;	pkt=273;	up=355;	down=618;	loss=0;	lat=22;	ip=192.168.129.224;	proto=TCP;	port=25
+1765087564239	SENSOR,network_sensor_1,157,1765087564237,anomaly=NONE;	pkt=262;	up=372;	down=1052;	loss=1;	lat=30;	ip=192.168.240.10;	proto=TCP;	port=110
+1765087564398	SENSOR,auth_sensor_1,114,1765087564395,anomaly=NONE;	user=operator;	success=false;	method=TOKEN;	src=192.168.1.50;	attempts=2;	session=0s
+1765087564712	SENSOR,network_sensor_1,158,1765087564710,anomaly=NONE;	pkt=178;	up=354;	down=256;	loss=1;	lat=10;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087565005	SENSOR,auth_sensor_1,115,1765087565003,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.173;	attempts=2;	session=7098s
+1765087565164	SENSOR,network_sensor_1,159,1765087565162,anomaly=NONE;	pkt=196;	up=221;	down=1591;	loss=1;	lat=61;	ip=8.8.8.8;	proto=UDP;	port=53
+1765087565700	SENSOR,auth_sensor_1,116,1765087565699,anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.248;	attempts=1;	session=6269s
+1765087565759	SENSOR,network_sensor_1,160,1765087565758,anomaly=NONE;	pkt=204;	up=342;	down=1266;	loss=2;	lat=5;	ip=8.8.8.8;	proto=TCP;	port=80
+1765087566166	SENSOR,network_sensor_1,161,1765087566165,anomaly=NONE;	pkt=65;	up=143;	down=1967;	loss=1;	lat=49;	ip=8.8.8.8;	proto=TCP;	port=80
+1765087566373	SENSOR,auth_sensor_1,117,1765087566371,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.137;	attempts=2;	session=5036s
+1765087566596	SENSOR,network_sensor_1,162,1765087566595,anomaly=NONE;	pkt=254;	up=415;	down=503;	loss=2;	lat=33;	ip=192.168.118.48;	proto=TCP;	port=80
+1765087567052	SENSOR,auth_sensor_1,118,1765087567050,anomaly=NONE;	user=admin;	success=false;	method=MFA;	src=192.168.1.223;	attempts=3;	session=0s
+1765087567155	SENSOR,network_sensor_1,163,1765087567153,anomaly=NONE;	pkt=263;	up=336;	down=1997;	loss=2;	lat=12;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765087567653	SENSOR,network_sensor_1,164,1765087567651,anomaly=NONE;	pkt=11;	up=334;	down=1452;	loss=1;	lat=42;	ip=8.8.8.8;	proto=TCP;	port=25
+1765087567711	SENSOR,auth_sensor_1,119,1765087567708,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.70;	attempts=1;	session=2943s
+1765087568074	SENSOR,network_sensor_1,165,1765087568072,anomaly=NONE;	pkt=16;	up=67;	down=221;	loss=0;	lat=75;	ip=192.168.141.207;	proto=TCP;	port=21
+1765087568400	SENSOR,auth_sensor_1,120,1765087568398,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.143;	attempts=1;	session=1198s
+1765087568652	SENSOR,network_sensor_1,166,1765087568651,anomaly=NONE;	pkt=26;	up=13;	down=903;	loss=2;	lat=54;	ip=192.168.205.44;	proto=TCP;	port=443
+1765087569070	SENSOR,auth_sensor_1,121,1765087569068,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.156;	attempts=2;	session=6348s
+1765087569097	SENSOR,network_sensor_1,167,1765087569095,anomaly=NONE;	pkt=78;	up=445;	down=213;	loss=2;	lat=75;	ip=192.168.140.38;	proto=TCP;	port=8080
+1765087569686	SENSOR,network_sensor_1,168,1765087569684,anomaly=NONE;	pkt=246;	up=477;	down=80;	loss=1;	lat=81;	ip=192.168.255.220;	proto=TCP;	port=80
+1765087569854	SENSOR,auth_sensor_1,122,1765087569854,anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.211;	attempts=2;	session=6854s
+1765087570281	SENSOR,network_sensor_1,169,1765087570278,anomaly=NONE;	pkt=231;	up=496;	down=333;	loss=0;	lat=50;	ip=192.168.216.232;	proto=ICMP;	port=0
+1765087570480	SENSOR,auth_sensor_1,123,1765087570478,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.116;	attempts=2;	session=3492s
+1765087570724	SENSOR,network_sensor_1,170,1765087570722,anomaly=NONE;	pkt=244;	up=52;	down=815;	loss=0;	lat=60;	ip=192.168.178.75;	proto=TCP;	port=25
+1765087571180	SENSOR,auth_sensor_1,124,1765087571180,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.106;	attempts=2;	session=1866s
+1765087571233	SENSOR,network_sensor_1,171,1765087571233,anomaly=NONE;	pkt=189;	up=76;	down=1841;	loss=1;	lat=84;	ip=192.168.45.140;	proto=UDP;	port=123
+1765087571814	SENSOR,network_sensor_1,172,1765087571812,anomaly=NONE;	pkt=248;	up=343;	down=846;	loss=1;	lat=29;	ip=8.8.8.8;	proto=TCP;	port=443
+1765087571894	SENSOR,auth_sensor_1,125,1765087571892,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.139;	attempts=2;	session=1952s
+1765087809480	SENSOR,network_sensor_1,173,1765087807980,anomaly=NONE;	pkt=109;	up=338;	down=579;	loss=0;	lat=93;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765087809480	SENSOR,network_sensor_1,174,1765087808484,anomaly=NONE;	pkt=277;	up=153;	down=1821;	loss=2;	lat=32;	ip=192.168.116.149;	proto=UDP;	port=5683
+1765087809480	SENSOR,network_sensor_1,175,1765087809080,anomaly=NONE;	pkt=219;	up=261;	down=538;	loss=0;	lat=51;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765087809480	ACK|SUBSCRIBED|network_sensor_1
+1765087809481	SENSOR,auth_sensor_1,126,1765087807980,anomaly=SPOOF;	user=adrnin;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
+1765087809481	SENSOR,auth_sensor_1,127,1765087808246,anomaly=SPOOF;	user=r00t;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
+1765087809481	SENSOR,auth_sensor_1,128,1765087808542,anomaly=SPOOF;	user=administrat0r;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=2;	session=0s
+1765087809481	SENSOR,auth_sensor_1,129,1765087808650,anomaly=SPOOF;	user=supp0rt;	success=false;	method=PASSWORD;	src=185.220.101.111;	attempts=1;	session=0s
+1765087809481	SENSOR,auth_sensor_1,130,1765087808707,anomaly=REPLAY;	user=developer;	success=false;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=-1s
+1765087809481	SENSOR,auth_sensor_1,131,1765087808847,anomaly=REPLAY;	user=analyst;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=299s
+1765087809481	SENSOR,auth_sensor_1,132,1765087808953,anomaly=REPLAY;	user=operator;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=1;	session=31s
+1765087809481	SENSOR,auth_sensor_1,133,1765087809060,anomaly=REPLAY;	user=admin;	success=true;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=18s
+1765087809482	SENSOR,auth_sensor_1,134,1765087809168,anomaly=REPLAY;	user=analyst;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=1;	session=272s
+1765087809482	SENSOR,auth_sensor_1,135,1765087809238,anomaly=REPLAY;	user=admin;	success=false;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=-1s
+1765087809482	SENSOR,auth_sensor_1,136,1765087809304,anomaly=REPLAY;	user=operator;	success=false;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=-1s
+1765087809482	SENSOR,auth_sensor_1,137,1765087809415,anomaly=REPLAY;	user=analyst;	success=true;	method=COOKIE_REPLAY;	src=185.220.101.111;	attempts=1;	session=265s
+1765087809482	ACK|SUBSCRIBED|auth_sensor_1
+1765087809483	SENSOR,auth_sensor_1,138,1765087809480,anomaly=REPLAY;	user=developer;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=122s
+1765087809501	SENSOR,network_sensor_1,176,1765087809499,anomaly=NONE;	pkt=204;	up=103;	down=544;	loss=2;	lat=53;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087809567	SENSOR,auth_sensor_1,139,1765087809565,anomaly=REPLAY;	user=guest;	success=true;	method=OLD_TOKEN;	src=185.220.101.111;	attempts=2;	session=208s
+1765087809674	SENSOR,auth_sensor_1,140,1765087809671,anomaly=REPLAY;	user=developer;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=1;	session=246s
+1765087809784	SENSOR,auth_sensor_1,141,1765087809783,anomaly=REPLAY;	user=system;	success=true;	method=STOLEN_SESSION;	src=185.220.101.111;	attempts=2;	session=81s
+1765087809852	SENSOR,auth_sensor_1,142,1765087809850,anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.89;	attempts=2;	session=0s
+1765087809986	SENSOR,auth_sensor_1,143,1765087809984,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.60;	attempts=1;	session=4409s
+1765087810086	SENSOR,network_sensor_1,177,1765087810084,anomaly=NONE;	pkt=128;	up=25;	down=1762;	loss=2;	lat=46;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087810124	SENSOR,auth_sensor_1,144,1765087810122,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.202;	attempts=1;	session=6872s
+1765087810230	SENSOR,auth_sensor_1,145,1765087810228,anomaly=NONE;	user=analyst;	success=true;	method=MFA;	src=192.168.1.144;	attempts=1;	session=3324s
+1765087810316	SENSOR,auth_sensor_1,146,1765087810314,anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.26;	attempts=2;	session=6023s
+1765087810403	SENSOR,auth_sensor_1,147,1765087810400,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.59;	attempts=1;	session=629s
+1765087810507	SENSOR,auth_sensor_1,148,1765087810505,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.137;	attempts=1;	session=1575s
+1765087810542	SENSOR,network_sensor_1,178,1765087810540,anomaly=NONE;	pkt=41;	up=392;	down=460;	loss=0;	lat=82;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765087810649	SENSOR,auth_sensor_1,149,1765087810647,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=4159s
+1765087810782	SENSOR,auth_sensor_1,150,1765087810779,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.11;	attempts=1;	session=4791s
+1765087810891	SENSOR,auth_sensor_1,151,1765087810889,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.155;	attempts=1;	session=1327s
+1765087810967	SENSOR,auth_sensor_1,152,1765087810965,anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.213;	attempts=2;	session=0s
+1765087811030	SENSOR,auth_sensor_1,153,1765087811027,anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.119;	attempts=2;	session=0s
+1765087811103	SENSOR,network_sensor_1,179,1765087811101,anomaly=NONE;	pkt=216;	up=62;	down=1451;	loss=1;	lat=30;	ip=192.168.224.52;	proto=TCP;	port=80
+1765087811105	SENSOR,auth_sensor_1,154,1765087811103,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.105;	attempts=2;	session=5878s
+1765087811227	SENSOR,auth_sensor_1,155,1765087811225,anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.32;	attempts=1;	session=2527s
+1765087811344	SENSOR,auth_sensor_1,156,1765087811342,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=5824s
+1765087811419	SENSOR,auth_sensor_1,157,1765087811417,anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.186;	attempts=2;	session=0s
+1765087811570	SENSOR,network_sensor_1,180,1765087811567,anomaly=NONE;	pkt=143;	up=389;	down=341;	loss=0;	lat=26;	ip=192.168.23.27;	proto=TCP;	port=25
+1765087812058	SENSOR,auth_sensor_1,158,1765087812056,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.131;	attempts=1;	session=5173s
+1765087812062	SENSOR,network_sensor_1,181,1765087812060,anomaly=NONE;	pkt=34;	up=489;	down=851;	loss=1;	lat=75;	ip=192.168.48.13;	proto=UDP;	port=53
+1765087812474	SENSOR,network_sensor_1,182,1765087812471,anomaly=NONE;	pkt=138;	up=80;	down=718;	loss=1;	lat=51;	ip=192.168.170.177;	proto=TCP;	port=80
+1765087812663	SENSOR,auth_sensor_1,159,1765087812661,anomaly=NONE;	user=admin;	success=true;	method=CERTIFICATE;	src=192.168.1.243;	attempts=1;	session=6192s
+1765087812921	SENSOR,network_sensor_1,183,1765087812919,anomaly=NONE;	pkt=183;	up=420;	down=166;	loss=1;	lat=53;	ip=192.168.212.227;	proto=TCP;	port=110
+1765087813375	SENSOR,auth_sensor_1,160,1765087813374,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.152;	attempts=2;	session=3102s
+1765087813434	SENSOR,network_sensor_1,184,1765087813432,anomaly=NONE;	pkt=83;	up=298;	down=481;	loss=0;	lat=99;	ip=8.8.8.8;	proto=UDP;	port=161
+1765087814022	SENSOR,network_sensor_1,185,1765087814020,anomaly=NONE;	pkt=282;	up=32;	down=1063;	loss=2;	lat=43;	ip=192.168.149.226;	proto=TCP;	port=25
+1765087814084	SENSOR,auth_sensor_1,161,1765087814082,anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.129;	attempts=2;	session=1151s
+1765087814609	SENSOR,network_sensor_1,186,1765087814606,anomaly=NONE;	pkt=167;	up=453;	down=947;	loss=2;	lat=31;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087814819	SENSOR,auth_sensor_1,162,1765087814817,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.232;	attempts=1;	session=1420s
+1765087815073	SENSOR,network_sensor_1,187,1765087815071,anomaly=NONE;	pkt=241;	up=189;	down=159;	loss=0;	lat=39;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765087815560	SENSOR,auth_sensor_1,163,1765087815559,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.189;	attempts=2;	session=3549s
+1765087815614	SENSOR,network_sensor_1,188,1765087815612,anomaly=NONE;	pkt=114;	up=405;	down=1198;	loss=1;	lat=33;	ip=8.8.8.8;	proto=UDP;	port=161
+1765087816069	SENSOR,network_sensor_1,189,1765087816067,anomaly=NONE;	pkt=131;	up=439;	down=761;	loss=2;	lat=12;	ip=192.168.14.227;	proto=TCP;	port=110
+1765087816170	SENSOR,auth_sensor_1,164,1765087816168,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.108;	attempts=1;	session=2188s
+1765087816517	SENSOR,network_sensor_1,190,1765087816515,anomaly=NONE;	pkt=287;	up=155;	down=486;	loss=1;	lat=90;	ip=8.8.8.8;	proto=TCP;	port=110
+1765087816933	SENSOR,auth_sensor_1,165,1765087816931,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.34;	attempts=2;	session=6625s
+1765087817080	SENSOR,network_sensor_1,191,1765087817078,anomaly=NONE;	pkt=99;	up=386;	down=1554;	loss=1;	lat=39;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087817523	SENSOR,network_sensor_1,192,1765087817521,anomaly=NONE;	pkt=102;	up=102;	down=385;	loss=2;	lat=58;	ip=192.168.54.47;	proto=UDP;	port=53
+1765087817687	SENSOR,auth_sensor_1,166,1765087817685,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.131;	attempts=1;	session=2727s
+1765087817990	SENSOR,network_sensor_1,193,1765087817988,anomaly=NONE;	pkt=223;	up=288;	down=1265;	loss=2;	lat=22;	ip=8.8.8.8;	proto=TCP;	port=25
+1765087818482	SENSOR,auth_sensor_1,167,1765087818482,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.210;	attempts=2;	session=4846s
+1765087818563	SENSOR,network_sensor_1,194,1765087818561,anomaly=NONE;	pkt=259;	up=498;	down=1558;	loss=1;	lat=17;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087819092	SENSOR,network_sensor_1,195,1765087819090,anomaly=NONE;	pkt=10;	up=31;	down=994;	loss=1;	lat=16;	ip=192.168.121.2;	proto=UDP;	port=161
+1765087819159	SENSOR,auth_sensor_1,168,1765087819157,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.164;	attempts=1;	session=5343s
+1765087819593	SENSOR,network_sensor_1,196,1765087819591,anomaly=NONE;	pkt=271;	up=451;	down=1103;	loss=2;	lat=25;	ip=8.8.8.8;	proto=TCP;	port=22
+1765087819895	SENSOR,auth_sensor_1,169,1765087819894,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.81;	attempts=1;	session=1495s
+1765087820096	SENSOR,network_sensor_1,197,1765087820094,anomaly=NONE;	pkt=2;	up=78;	down=1634;	loss=2;	lat=83;	ip=8.8.8.8;	proto=TCP;	port=80
+1765087820551	SENSOR,network_sensor_1,198,1765087820549,anomaly=NONE;	pkt=82;	up=32;	down=1072;	loss=2;	lat=60;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765087820602	SENSOR,auth_sensor_1,170,1765087820599,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.217;	attempts=1;	session=5386s
+1765087821125	SENSOR,network_sensor_1,199,1765087821123,anomaly=NONE;	pkt=150;	up=378;	down=1208;	loss=2;	lat=86;	ip=192.168.53.149;	proto=TCP;	port=80
+1765087821366	SENSOR,auth_sensor_1,171,1765087821363,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.225;	attempts=1;	session=6800s
+1765087821558	SENSOR,network_sensor_1,200,1765087821556,anomaly=NONE;	pkt=147;	up=378;	down=1156;	loss=2;	lat=62;	ip=192.168.243.153;	proto=UDP;	port=5683
+1765087821996	SENSOR,auth_sensor_1,172,1765087821995,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.144;	attempts=2;	session=3592s
+1765087822155	SENSOR,network_sensor_1,201,1765087822152,anomaly=NONE;	pkt=96;	up=129;	down=1635;	loss=1;	lat=85;	ip=192.168.132.4;	proto=UDP;	port=53
+1765087822567	SENSOR,network_sensor_1,202,1765087822565,anomaly=NONE;	pkt=92;	up=460;	down=589;	loss=0;	lat=20;	ip=192.168.165.169;	proto=UDP;	port=53
+1765087822721	SENSOR,auth_sensor_1,173,1765087822719,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.18;	attempts=1;	session=6050s
+1765087823075	SENSOR,network_sensor_1,203,1765087823073,anomaly=NONE;	pkt=198;	up=239;	down=1148;	loss=2;	lat=40;	ip=8.8.8.8;	proto=UDP;	port=161
+1765087823492	SENSOR,auth_sensor_1,174,1765087823490,anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=0s
+1765087823607	SENSOR,network_sensor_1,204,1765087823604,anomaly=NONE;	pkt=170;	up=136;	down=567;	loss=1;	lat=12;	ip=8.8.8.8;	proto=UDP;	port=53
+1765087824072	SENSOR,network_sensor_1,205,1765087824070,anomaly=NONE;	pkt=22;	up=94;	down=425;	loss=2;	lat=16;	ip=8.8.8.8;	proto=UDP;	port=53
+1765087824244	SENSOR,auth_sensor_1,175,1765087824242,anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.221;	attempts=1;	session=0s
+1765087824644	SENSOR,network_sensor_1,206,1765087824643,anomaly=NONE;	pkt=72;	up=416;	down=1301;	loss=0;	lat=74;	ip=8.8.8.8;	proto=UDP;	port=53
+1765087825012	SENSOR,auth_sensor_1,176,1765087825010,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.149;	attempts=2;	session=5553s
+1765087825187	SENSOR,network_sensor_1,207,1765087825186,anomaly=NONE;	pkt=122;	up=362;	down=1562;	loss=1;	lat=63;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087825599	SENSOR,network_sensor_1,208,1765087825587,anomaly=NONE;	pkt=108;	up=125;	down=1838;	loss=2;	lat=30;	ip=8.8.8.8;	proto=TCP;	port=110
+1765087825768	SENSOR,auth_sensor_1,177,1765087825766,anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.57;	attempts=1;	session=6522s
+1765087826120	SENSOR,network_sensor_1,209,1765087826118,anomaly=NONE;	pkt=90;	up=240;	down=1149;	loss=2;	lat=97;	ip=8.8.8.8;	proto=TCP;	port=21
+1765087826434	SENSOR,auth_sensor_1,178,1765087826433,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.10;	attempts=1;	session=5357s
+1765087826583	SENSOR,network_sensor_1,210,1765087826583,anomaly=NONE;	pkt=159;	up=18;	down=1938;	loss=1;	lat=49;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765087827111	SENSOR,auth_sensor_1,179,1765087827109,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.177;	attempts=2;	session=2317s
+1765087827157	SENSOR,network_sensor_1,211,1765087827155,anomaly=NONE;	pkt=239;	up=217;	down=1043;	loss=2;	lat=8;	ip=192.168.194.18;	proto=UDP;	port=161
+1765087827654	SENSOR,network_sensor_1,212,1765087827652,anomaly=NONE;	pkt=161;	up=353;	down=443;	loss=2;	lat=82;	ip=192.168.36.250;	proto=TCP;	port=110
+1765087827874	SENSOR,auth_sensor_1,180,1765087827872,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.162;	attempts=1;	session=2635s
+1765087828059	SENSOR,network_sensor_1,213,1765087828057,anomaly=NONE;	pkt=288;	up=223;	down=1346;	loss=1;	lat=46;	ip=8.8.8.8;	proto=TCP;	port=25
+1765087828570	SENSOR,auth_sensor_1,181,1765087828569,anomaly=NONE;	user=analyst;	success=true;	method=CERTIFICATE;	src=192.168.1.228;	attempts=1;	session=5733s
+1765087828577	SENSOR,network_sensor_1,214,1765087828575,anomaly=NONE;	pkt=75;	up=379;	down=1921;	loss=0;	lat=10;	ip=192.168.100.7;	proto=UDP;	port=1883
+1765087829058	SENSOR,network_sensor_1,215,1765087829056,anomaly=NONE;	pkt=61;	up=387;	down=1965;	loss=2;	lat=62;	ip=192.168.65.238;	proto=UDP;	port=53
+1765087829320	SENSOR,auth_sensor_1,182,1765087829319,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.34;	attempts=1;	session=3129s
+1765088876296	SENSOR,network_sensor_1,216,1765088874668,anomaly=NONE;	pkt=11;	up=325;	down=727;	loss=2;	lat=10;	ip=192.168.43.174;	proto=UDP;	port=123
+1765088876305	SENSOR,network_sensor_1,217,1765088875201,anomaly=NONE;	pkt=247;	up=421;	down=1870;	loss=1;	lat=9;	ip=8.8.8.8;	proto=TCP;	port=22
+1765088876305	SENSOR,network_sensor_1,218,1765088875754,anomaly=NONE;	pkt=33;	up=316;	down=557;	loss=2;	lat=10;	ip=192.168.154.102;	proto=UDP;	port=123
+1765088876305	SENSOR,network_sensor_1,219,1765088876200,anomaly=NONE;	pkt=3;	up=203;	down=1077;	loss=2;	lat=13;	ip=192.168.179.185;	proto=ICMP;	port=0
+1765088876305	ACK|SUBSCRIBED|network_sensor_1
+1765088876306	SENSOR,auth_sensor_1,183,1765088874774,anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.67;	attempts=1;	session=6290s
+1765088876306	SENSOR,auth_sensor_1,184,1765088875530,anomaly=NONE;	user=system;	success=false;	method=TOKEN;	src=192.168.1.138;	attempts=3;	session=0s
+1765088876306	SENSOR,auth_sensor_1,185,1765088876193,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.110;	attempts=2;	session=1993s
+1765088876306	ACK|SUBSCRIBED|auth_sensor_1
+1765088876687	SENSOR,network_sensor_1,220,1765088876685,anomaly=NONE;	pkt=130;	up=178;	down=393;	loss=1;	lat=28;	ip=8.8.8.8;	proto=TCP;	port=25
+1765088876952	SENSOR,auth_sensor_1,186,1765088876950,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.130;	attempts=1;	session=3386s
+1765088877222	SENSOR,network_sensor_1,221,1765088877220,anomaly=NONE;	pkt=115;	up=429;	down=937;	loss=1;	lat=55;	ip=192.168.183.133;	proto=TCP;	port=8080
+1765088877659	SENSOR,auth_sensor_1,187,1765088877657,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.154;	attempts=2;	session=2116s
+1765088877671	SENSOR,network_sensor_1,222,1765088877669,anomaly=NONE;	pkt=97;	up=332;	down=1956;	loss=0;	lat=65;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765088878121	SENSOR,network_sensor_1,223,1765088878119,anomaly=NONE;	pkt=135;	up=208;	down=1163;	loss=1;	lat=23;	ip=8.8.8.8;	proto=UDP;	port=1883
+1765088878443	SENSOR,auth_sensor_1,188,1765088878441,anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.40;	attempts=1;	session=2988s
+1765088878659	SENSOR,network_sensor_1,224,1765088878657,anomaly=NONE;	pkt=247;	up=419;	down=205;	loss=2;	lat=68;	ip=192.168.1.217;	proto=TCP;	port=80
+1765088879098	SENSOR,auth_sensor_1,189,1765088879096,anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.58;	attempts=2;	session=1416s
+1765088879103	SENSOR,network_sensor_1,225,1765088879101,anomaly=NONE;	pkt=205;	up=482;	down=917;	loss=1;	lat=47;	ip=192.168.48.137;	proto=TCP;	port=25
+1765088879641	SENSOR,network_sensor_1,226,1765088879639,anomaly=NONE;	pkt=209;	up=460;	down=847;	loss=1;	lat=58;	ip=8.8.8.8;	proto=TCP;	port=25
+1765088879876	SENSOR,auth_sensor_1,190,1765088879873,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.199;	attempts=2;	session=4483s
+1765088880049	SENSOR,network_sensor_1,227,1765088880047,anomaly=NONE;	pkt=269;	up=159;	down=541;	loss=2;	lat=65;	ip=192.168.11.69;	proto=TCP;	port=25
+1765088880562	SENSOR,auth_sensor_1,191,1765088880560,anomaly=NONE;	user=developer;	success=false;	method=TOKEN;	src=192.168.1.235;	attempts=2;	session=0s
+1765088880588	SENSOR,network_sensor_1,228,1765088880585,anomaly=NONE;	pkt=191;	up=208;	down=1541;	loss=1;	lat=82;	ip=192.168.69.252;	proto=UDP;	port=123
+1765088881162	SENSOR,network_sensor_1,229,1765088881160,anomaly=NONE;	pkt=125;	up=262;	down=1464;	loss=2;	lat=75;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765088881169	SENSOR,auth_sensor_1,192,1765088881167,anomaly=NONE;	user=analyst;	success=false;	method=TOKEN;	src=192.168.1.54;	attempts=2;	session=0s
+1765088881692	SENSOR,network_sensor_1,230,1765088881690,anomaly=NONE;	pkt=153;	up=43;	down=1123;	loss=2;	lat=51;	ip=192.168.161.110;	proto=TCP;	port=21
+1765088881900	SENSOR,auth_sensor_1,193,1765088881898,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.151;	attempts=2;	session=5528s
+1765088882271	SENSOR,network_sensor_1,231,1765088882269,anomaly=NONE;	pkt=218;	up=335;	down=1714;	loss=1;	lat=75;	ip=8.8.8.8;	proto=UDP;	port=1883
+1765088882586	SENSOR,auth_sensor_1,194,1765088882584,anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.95;	attempts=1;	session=1743s
+1765088882779	SENSOR,network_sensor_1,232,1765088882777,anomaly=NONE;	pkt=258;	up=40;	down=272;	loss=0;	lat=46;	ip=192.168.66.6;	proto=TCP;	port=80
+1765088883202	SENSOR,auth_sensor_1,195,1765088883200,anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.32;	attempts=2;	session=0s
+1765088883326	SENSOR,network_sensor_1,233,1765088883324,anomaly=NONE;	pkt=133;	up=117;	down=745;	loss=2;	lat=17;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088883828	SENSOR,auth_sensor_1,196,1765088883826,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.54;	attempts=2;	session=6404s
+1765088883914	SENSOR,network_sensor_1,234,1765088883912,anomaly=NONE;	pkt=45;	up=57;	down=1029;	loss=1;	lat=48;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088884509	SENSOR,network_sensor_1,235,1765088884507,anomaly=NONE;	pkt=136;	up=40;	down=1823;	loss=0;	lat=49;	ip=192.168.116.69;	proto=TCP;	port=22
+1765088884533	SENSOR,auth_sensor_1,197,1765088884531,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.197;	attempts=1;	session=5696s
+1765088884939	SENSOR,network_sensor_1,236,1765088884937,anomaly=NONE;	pkt=38;	up=68;	down=1891;	loss=2;	lat=21;	ip=192.168.62.226;	proto=TCP;	port=443
+1765088885273	SENSOR,auth_sensor_1,198,1765088885271,anomaly=NONE;	user=operator;	success=true;	method=CERTIFICATE;	src=192.168.1.246;	attempts=1;	session=3353s
+1765088885498	SENSOR,network_sensor_1,237,1765088885494,anomaly=NONE;	pkt=193;	up=363;	down=294;	loss=1;	lat=37;	ip=8.8.8.8;	proto=TCP;	port=110
+1765088885978	SENSOR,auth_sensor_1,199,1765088885976,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.176;	attempts=1;	session=5332s
+1765088885981	SENSOR,network_sensor_1,238,1765088885980,anomaly=NONE;	pkt=212;	up=246;	down=494;	loss=0;	lat=78;	ip=8.8.8.8;	proto=TCP;	port=110
+1765088886406	SENSOR,network_sensor_1,239,1765088886404,anomaly=NONE;	pkt=276;	up=60;	down=859;	loss=0;	lat=80;	ip=192.168.12.199;	proto=UDP;	port=53
+1765088886671	SENSOR,auth_sensor_1,200,1765088886669,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.79;	attempts=2;	session=4118s
+1765088886837	SENSOR,network_sensor_1,240,1765088886835,anomaly=NONE;	pkt=122;	up=240;	down=74;	loss=1;	lat=28;	ip=192.168.214.107;	proto=TCP;	port=8080
+1765088887245	SENSOR,network_sensor_1,241,1765088887244,anomaly=NONE;	pkt=128;	up=270;	down=345;	loss=0;	lat=20;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765088887310	SENSOR,auth_sensor_1,201,1765088887309,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.214;	attempts=1;	session=7038s
+1765088887670	SENSOR,network_sensor_1,242,1765088887668,anomaly=NONE;	pkt=28;	up=204;	down=940;	loss=2;	lat=12;	ip=192.168.247.209;	proto=UDP;	port=53
+1765088887916	SENSOR,auth_sensor_1,202,1765088887914,anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.128;	attempts=2;	session=788s
+1765088888155	SENSOR,network_sensor_1,243,1765088888153,anomaly=NONE;	pkt=12;	up=188;	down=210;	loss=1;	lat=97;	ip=192.168.74.75;	proto=TCP;	port=25
+1765088888659	SENSOR,auth_sensor_1,203,1765088888656,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.38;	attempts=2;	session=1110s
+1765088888683	SENSOR,network_sensor_1,244,1765088888681,anomaly=NONE;	pkt=242;	up=434;	down=1407;	loss=2;	lat=21;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765088889116	SENSOR,network_sensor_1,245,1765088889114,anomaly=NONE;	pkt=48;	up=260;	down=756;	loss=2;	lat=25;	ip=192.168.253.91;	proto=TCP;	port=22
+1765088889429	SENSOR,auth_sensor_1,204,1765088889426,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.142;	attempts=2;	session=5222s
+1765088889575	SENSOR,network_sensor_1,246,1765088889573,anomaly=NONE;	pkt=189;	up=462;	down=507;	loss=1;	lat=34;	ip=8.8.8.8;	proto=TCP;	port=25
+1765088889982	SENSOR,network_sensor_1,247,1765088889981,anomaly=NONE;	pkt=116;	up=97;	down=1454;	loss=0;	lat=47;	ip=8.8.8.8;	proto=TCP;	port=443
+1765088890175	SENSOR,auth_sensor_1,205,1765088890173,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.80;	attempts=2;	session=2730s
+1765088890503	SENSOR,network_sensor_1,248,1765088890500,anomaly=NONE;	pkt=106;	up=70;	down=672;	loss=0;	lat=14;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088890835	SENSOR,auth_sensor_1,206,1765088890834,anomaly=NONE;	user=guest;	success=true;	method=CERTIFICATE;	src=192.168.1.41;	attempts=2;	session=740s
+1765088890962	SENSOR,network_sensor_1,249,1765088890960,anomaly=NONE;	pkt=63;	up=290;	down=339;	loss=0;	lat=50;	ip=192.168.152.124;	proto=UDP;	port=5683
+1765088891368	SENSOR,network_sensor_1,250,1765088891367,anomaly=NONE;	pkt=139;	up=271;	down=1083;	loss=0;	lat=71;	ip=192.168.118.132;	proto=TCP;	port=22
+1765088891513	SENSOR,auth_sensor_1,207,1765088891511,anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.211;	attempts=2;	session=2528s
+1765088891949	SENSOR,network_sensor_1,251,1765088891948,anomaly=NONE;	pkt=105;	up=310;	down=993;	loss=0;	lat=15;	ip=192.168.183.23;	proto=UDP;	port=1883
+1765088892230	SENSOR,auth_sensor_1,208,1765088892228,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.98;	attempts=1;	session=6007s
+1765088892406	SENSOR,network_sensor_1,252,1765088892404,anomaly=NONE;	pkt=155;	up=278;	down=1670;	loss=2;	lat=29;	ip=192.168.34.212;	proto=UDP;	port=161
+1765088892815	SENSOR,network_sensor_1,253,1765088892814,anomaly=NONE;	pkt=288;	up=60;	down=498;	loss=0;	lat=80;	ip=8.8.8.8;	proto=TCP;	port=443
+1765088892858	SENSOR,auth_sensor_1,209,1765088892856,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.23;	attempts=1;	session=5704s
+1765088893222	SENSOR,network_sensor_1,254,1765088893220,anomaly=NONE;	pkt=222;	up=12;	down=993;	loss=2;	lat=98;	ip=192.168.103.220;	proto=TCP;	port=25
+1765088893468	SENSOR,auth_sensor_1,210,1765088893467,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.226;	attempts=1;	session=5220s
+1765088893798	SENSOR,network_sensor_1,255,1765088893796,anomaly=NONE;	pkt=249;	up=61;	down=1019;	loss=2;	lat=38;	ip=192.168.24.87;	proto=TCP;	port=443
+1765088894162	SENSOR,auth_sensor_1,211,1765088894161,anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.81;	attempts=1;	session=0s
+1765088894205	SENSOR,network_sensor_1,256,1765088894203,anomaly=NONE;	pkt=292;	up=487;	down=1234;	loss=1;	lat=6;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088894695	SENSOR,network_sensor_1,257,1765088894693,anomaly=NONE;	pkt=123;	up=40;	down=1914;	loss=1;	lat=6;	ip=8.8.8.8;	proto=TCP;	port=110
+1765088894822	SENSOR,auth_sensor_1,212,1765088894820,anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.178;	attempts=2;	session=849s
+1765088895148	SENSOR,network_sensor_1,258,1765088895147,anomaly=NONE;	pkt=257;	up=247;	down=1939;	loss=2;	lat=75;	ip=8.8.8.8;	proto=TCP;	port=25
+1765088895511	SENSOR,auth_sensor_1,213,1765088895509,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.95;	attempts=1;	session=2009s
+1765088895561	SENSOR,network_sensor_1,259,1765088895559,anomaly=NONE;	pkt=102;	up=166;	down=1998;	loss=1;	lat=93;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088896133	SENSOR,network_sensor_1,260,1765088896131,anomaly=NONE;	pkt=53;	up=498;	down=1481;	loss=1;	lat=77;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765088896165	SENSOR,auth_sensor_1,214,1765088896164,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.228;	attempts=1;	session=5719s
+1765088922514	SENSOR,network_sensor_1,261,1765088921018,anomaly=NONE;	pkt=196;	up=357;	down=1797;	loss=2;	lat=30;	ip=192.168.49.5;	proto=TCP;	port=443
+1765088922514	SENSOR,network_sensor_1,262,1765088921621,anomaly=NONE;	pkt=193;	up=443;	down=540;	loss=2;	lat=37;	ip=192.168.61.17;	proto=TCP;	port=22
+1765088922515	SENSOR,network_sensor_1,263,1765088922091,anomaly=NONE;	pkt=285;	up=479;	down=393;	loss=0;	lat=54;	ip=192.168.184.138;	proto=TCP;	port=22
+1765088922515	ACK|SUBSCRIBED|network_sensor_1
+1765088922515	SENSOR,auth_sensor_1,215,1765088921018,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.120;	attempts=1;	session=788s
+1765088922515	SENSOR,auth_sensor_1,216,1765088921775,anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.38;	attempts=2;	session=4614s
+1765088922515	SENSOR,auth_sensor_1,217,1765088922504,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.228;	attempts=1;	session=2421s
+1765088922515	ACK|SUBSCRIBED|auth_sensor_1
+1765088922591	SENSOR,network_sensor_1,264,1765088922589,anomaly=NONE;	pkt=51;	up=299;	down=288;	loss=0;	lat=75;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088923065	SENSOR,network_sensor_1,265,1765088923062,anomaly=NONE;	pkt=273;	up=252;	down=1015;	loss=0;	lat=52;	ip=192.168.238.42;	proto=UDP;	port=53
+1765088923161	SENSOR,auth_sensor_1,218,1765088923158,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.154;	attempts=2;	session=3479s
+1765088923544	SENSOR,network_sensor_1,266,1765088923541,anomaly=NONE;	pkt=266;	up=66;	down=242;	loss=2;	lat=89;	ip=8.8.8.8;	proto=TCP;	port=22
+1765088923950	SENSOR,auth_sensor_1,219,1765088923948,anomaly=NONE;	user=guest;	success=false;	method=TOKEN;	src=192.168.1.50;	attempts=1;	session=0s
+1765088923959	SENSOR,network_sensor_1,267,1765088923957,anomaly=NONE;	pkt=158;	up=124;	down=612;	loss=0;	lat=22;	ip=192.168.185.255;	proto=UDP;	port=161
+1765088924462	SENSOR,network_sensor_1,268,1765088924460,anomaly=NONE;	pkt=240;	up=99;	down=868;	loss=2;	lat=46;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088924596	SENSOR,auth_sensor_1,220,1765088924594,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.135;	attempts=1;	session=1571s
+1765088925053	SENSOR,network_sensor_1,269,1765088925050,anomaly=NONE;	pkt=66;	up=226;	down=604;	loss=0;	lat=20;	ip=8.8.8.8;	proto=TCP;	port=110
+1765088925226	SENSOR,auth_sensor_1,221,1765088925223,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.221;	attempts=1;	session=4563s
+1765088925556	SENSOR,network_sensor_1,270,1765088925554,anomaly=NONE;	pkt=295;	up=256;	down=99;	loss=2;	lat=55;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765088925893	SENSOR,auth_sensor_1,222,1765088925891,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.147;	attempts=1;	session=2079s
+1765088926114	SENSOR,network_sensor_1,271,1765088926112,anomaly=NONE;	pkt=163;	up=309;	down=549;	loss=2;	lat=35;	ip=192.168.132.38;	proto=TCP;	port=22
+1765088926600	SENSOR,auth_sensor_1,223,1765088926597,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.225;	attempts=1;	session=1703s
+1765088926607	SENSOR,network_sensor_1,272,1765088926605,anomaly=NONE;	pkt=142;	up=261;	down=945;	loss=2;	lat=81;	ip=192.168.188.206;	proto=UDP;	port=53
+1765088927146	SENSOR,network_sensor_1,273,1765088927144,anomaly=NONE;	pkt=285;	up=202;	down=1490;	loss=2;	lat=64;	ip=192.168.128.90;	proto=UDP;	port=161
+1765088927255	SENSOR,auth_sensor_1,224,1765088927253,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.64;	attempts=2;	session=3654s
+1765088927588	SENSOR,network_sensor_1,274,1765088927586,anomaly=NONE;	pkt=177;	up=472;	down=487;	loss=1;	lat=95;	ip=192.168.73.142;	proto=TCP;	port=8080
+1765088928041	SENSOR,auth_sensor_1,225,1765088928039,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.160;	attempts=2;	session=3452s
+1765088928102	SENSOR,network_sensor_1,275,1765088928100,anomaly=NONE;	pkt=226;	up=330;	down=1410;	loss=0;	lat=26;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088928579	SENSOR,network_sensor_1,276,1765088928577,anomaly=NONE;	pkt=256;	up=147;	down=699;	loss=0;	lat=45;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088928806	SENSOR,auth_sensor_1,226,1765088928803,anomaly=NONE;	user=developer;	success=true;	method=MFA;	src=192.168.1.100;	attempts=1;	session=6677s
+1765088929041	SENSOR,network_sensor_1,277,1765088929039,anomaly=NONE;	pkt=136;	up=415;	down=1260;	loss=2;	lat=66;	ip=192.168.155.15;	proto=TCP;	port=22
+1765088929432	SENSOR,auth_sensor_1,227,1765088929430,anomaly=NONE;	user=admin;	success=false;	method=PASSWORD;	src=192.168.1.238;	attempts=2;	session=0s
+1765088929624	SENSOR,network_sensor_1,278,1765088929622,anomaly=NONE;	pkt=125;	up=73;	down=1297;	loss=1;	lat=89;	ip=192.168.131.0;	proto=UDP;	port=1883
+1765088930076	SENSOR,network_sensor_1,279,1765088930074,anomaly=NONE;	pkt=75;	up=495;	down=1855;	loss=1;	lat=45;	ip=192.168.72.124;	proto=TCP;	port=22
+1765088930151	SENSOR,auth_sensor_1,228,1765088930148,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.67;	attempts=1;	session=1252s
+1765088930574	SENSOR,network_sensor_1,280,1765088930572,anomaly=NONE;	pkt=150;	up=141;	down=1424;	loss=0;	lat=93;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088930848	SENSOR,auth_sensor_1,229,1765088930846,anomaly=NONE;	user=admin;	success=true;	method=MFA;	src=192.168.1.188;	attempts=2;	session=809s
+1765088931073	SENSOR,network_sensor_1,281,1765088931070,anomaly=NONE;	pkt=85;	up=355;	down=1867;	loss=2;	lat=85;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088931457	SENSOR,auth_sensor_1,230,1765088931455,anomaly=NONE;	user=guest;	success=true;	method=MFA;	src=192.168.1.77;	attempts=2;	session=3641s
+1765088931585	SENSOR,network_sensor_1,282,1765088931583,anomaly=NONE;	pkt=14;	up=464;	down=1981;	loss=2;	lat=99;	ip=8.8.8.8;	proto=UDP;	port=1883
+1765088932041	SENSOR,network_sensor_1,283,1765088932039,anomaly=NONE;	pkt=77;	up=123;	down=279;	loss=1;	lat=47;	ip=8.8.8.8;	proto=UDP;	port=161
+1765088932246	SENSOR,auth_sensor_1,231,1765088932244,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.131;	attempts=2;	session=3609s
+1765088932541	SENSOR,network_sensor_1,284,1765088932539,anomaly=NONE;	pkt=108;	up=443;	down=1153;	loss=2;	lat=60;	ip=192.168.93.203;	proto=TCP;	port=21
+1765088932990	SENSOR,auth_sensor_1,232,1765088932988,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.143;	attempts=2;	session=3678s
+1765088933011	SENSOR,network_sensor_1,285,1765088933009,anomaly=NONE;	pkt=299;	up=498;	down=1084;	loss=2;	lat=5;	ip=8.8.8.8;	proto=UDP;	port=161
+1765088933436	SENSOR,network_sensor_1,286,1765088933434,anomaly=NONE;	pkt=152;	up=260;	down=111;	loss=2;	lat=97;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088933660	SENSOR,auth_sensor_1,233,1765088933659,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.137;	attempts=1;	session=596s
+1765088933993	SENSOR,network_sensor_1,287,1765088933991,anomaly=NONE;	pkt=88;	up=171;	down=1470;	loss=2;	lat=26;	ip=192.168.241.201;	proto=TCP;	port=25
+1765088934297	SENSOR,auth_sensor_1,234,1765088934295,anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.197;	attempts=2;	session=0s
+1765088934518	SENSOR,network_sensor_1,288,1765088934516,anomaly=NONE;	pkt=178;	up=402;	down=1367;	loss=1;	lat=22;	ip=192.168.71.31;	proto=TCP;	port=443
+1765088934985	SENSOR,network_sensor_1,289,1765088934983,anomaly=NONE;	pkt=136;	up=127;	down=984;	loss=0;	lat=47;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088935011	SENSOR,auth_sensor_1,235,1765088935009,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.68;	attempts=1;	session=2862s
+1765088935508	SENSOR,network_sensor_1,290,1765088935506,anomaly=NONE;	pkt=32;	up=137;	down=738;	loss=0;	lat=60;	ip=192.168.70.219;	proto=ICMP;	port=0
+1765088935731	SENSOR,auth_sensor_1,236,1765088935729,anomaly=NONE;	user=admin;	success=false;	method=TOKEN;	src=192.168.1.57;	attempts=1;	session=0s
+1765088936084	SENSOR,network_sensor_1,291,1765088936083,anomaly=NONE;	pkt=298;	up=416;	down=1105;	loss=1;	lat=91;	ip=8.8.8.8;	proto=TCP;	port=21
+1765088936385	SENSOR,auth_sensor_1,237,1765088936383,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.225;	attempts=2;	session=4763s
+1765088936510	SENSOR,network_sensor_1,292,1765088936508,anomaly=NONE;	pkt=129;	up=258;	down=1470;	loss=1;	lat=86;	ip=192.168.12.109;	proto=TCP;	port=22
+1765088937018	SENSOR,network_sensor_1,293,1765088937017,anomaly=NONE;	pkt=123;	up=310;	down=1144;	loss=2;	lat=41;	ip=192.168.149.90;	proto=UDP;	port=161
+1765088937068	SENSOR,auth_sensor_1,238,1765088937068,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.174;	attempts=1;	session=2720s
+1765088937618	SENSOR,network_sensor_1,294,1765088937616,anomaly=NONE;	pkt=25;	up=89;	down=1392;	loss=1;	lat=41;	ip=192.168.30.188;	proto=UDP;	port=5683
+1765088937853	SENSOR,auth_sensor_1,239,1765088937848,anomaly=NONE;	user=operator;	success=false;	method=MFA;	src=192.168.1.87;	attempts=3;	session=0s
+1765088938097	SENSOR,network_sensor_1,295,1765088938095,anomaly=NONE;	pkt=239;	up=240;	down=1599;	loss=0;	lat=32;	ip=192.168.53.33;	proto=TCP;	port=443
+1765088938538	SENSOR,network_sensor_1,296,1765088938537,anomaly=NONE;	pkt=144;	up=37;	down=1256;	loss=2;	lat=21;	ip=8.8.8.8;	proto=TCP;	port=25
+1765088938550	SENSOR,auth_sensor_1,240,1765088938549,anomaly=NONE;	user=guest;	success=true;	method=CERTIFICATE;	src=192.168.1.197;	attempts=2;	session=4750s
+1765088938974	SENSOR,network_sensor_1,297,1765088938972,anomaly=NONE;	pkt=271;	up=83;	down=708;	loss=2;	lat=43;	ip=8.8.8.8;	proto=UDP;	port=5683
+1765088939325	SENSOR,auth_sensor_1,241,1765088939322,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.174;	attempts=1;	session=1297s
+1765088939490	SENSOR,network_sensor_1,298,1765088939488,anomaly=NONE;	pkt=156;	up=260;	down=908;	loss=0;	lat=48;	ip=192.168.186.128;	proto=UDP;	port=161
+1765088939997	SENSOR,network_sensor_1,299,1765088939933,anomaly=NONE;	pkt=268;	up=464;	down=853;	loss=1;	lat=74;	ip=8.8.8.8;	proto=UDP;	port=123
+1765088939998	SENSOR,auth_sensor_1,242,1765088939989,anomaly=NONE;	user=guest;	success=true;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=6334s
+1765088940491	SENSOR,network_sensor_1,300,1765088940489,anomaly=NONE;	pkt=107;	up=478;	down=1530;	loss=2;	lat=35;	ip=192.168.52.84;	proto=UDP;	port=161
+1765088940714	SENSOR,auth_sensor_1,243,1765088940712,anomaly=NONE;	user=developer;	success=true;	method=TOKEN;	src=192.168.1.25;	attempts=1;	session=3344s
+1765088940922	SENSOR,network_sensor_1,301,1765088940920,anomaly=NONE;	pkt=170;	up=405;	down=1481;	loss=1;	lat=70;	ip=8.8.8.8;	proto=TCP;	port=80
+1765088941345	SENSOR,network_sensor_1,302,1765088941343,anomaly=NONE;	pkt=296;	up=451;	down=411;	loss=1;	lat=82;	ip=8.8.8.8;	proto=UDP;	port=161
+1765088941455	SENSOR,auth_sensor_1,244,1765088941455,anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.230;	attempts=2;	session=5834s
+1765088941805	SENSOR,network_sensor_1,303,1765088941803,anomaly=NONE;	pkt=130;	up=391;	down=1537;	loss=2;	lat=44;	ip=192.168.88.157;	proto=TCP;	port=443
+1765088942221	SENSOR,auth_sensor_1,245,1765088942219,anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.36;	attempts=1;	session=6188s
+1765088942221	SENSOR,network_sensor_1,304,1765088942219,anomaly=NONE;	pkt=120;	up=347;	down=1634;	loss=2;	lat=78;	ip=8.8.8.8;	proto=TCP;	port=110
+1765089432398	SENSOR,network_sensor_1,305,1765089430756,anomaly=NONE;	pkt=105;	up=132;	down=821;	loss=0;	lat=63;	ip=192.168.133.216;	proto=TCP;	port=443
+1765089432409	SENSOR,network_sensor_1,306,1765089431258,anomaly=NONE;	pkt=168;	up=434;	down=1390;	loss=0;	lat=85;	ip=192.168.216.222;	proto=TCP;	port=8080
+1765089432410	SENSOR,network_sensor_1,307,1765089431726,anomaly=NONE;	pkt=79;	up=45;	down=1543;	loss=0;	lat=95;	ip=192.168.28.50;	proto=ICMP;	port=0
+1765089432410	SENSOR,network_sensor_1,308,1765089432179,anomaly=NONE;	pkt=161;	up=365;	down=366;	loss=0;	lat=42;	ip=192.168.91.151;	proto=UDP;	port=161
+1765089432410	ACK|SUBSCRIBED|network_sensor_1
+1765089432410	SENSOR,auth_sensor_1,246,1765089430772,anomaly=NONE;	user=system;	success=false;	method=PASSWORD;	src=192.168.1.166;	attempts=2;	session=0s
+1765089432410	SENSOR,auth_sensor_1,247,1765089431502,anomaly=NONE;	user=developer;	success=false;	method=PASSWORD;	src=192.168.1.10;	attempts=2;	session=0s
+1765089432410	SENSOR,auth_sensor_1,248,1765089432154,anomaly=NONE;	user=developer;	success=false;	method=TOKEN;	src=192.168.1.78;	attempts=3;	session=0s
+1765089432411	ACK|SUBSCRIBED|auth_sensor_1
+1765089432642	SENSOR,network_sensor_1,309,1765089432638,anomaly=NONE;	pkt=152;	up=360;	down=1644;	loss=1;	lat=98;	ip=192.168.207.31;	proto=TCP;	port=80
+1765089432847	SENSOR,auth_sensor_1,249,1765089432845,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.32;	attempts=1;	session=1911s
+1765089433189	SENSOR,network_sensor_1,310,1765089433187,anomaly=NONE;	pkt=46;	up=327;	down=1289;	loss=0;	lat=30;	ip=192.168.87.139;	proto=TCP;	port=25
+1765089433468	SENSOR,auth_sensor_1,250,1765089433465,anomaly=NONE;	user=admin;	success=true;	method=TOKEN;	src=192.168.1.40;	attempts=1;	session=5275s
+1765089433738	SENSOR,network_sensor_1,311,1765089433735,anomaly=NONE;	pkt=212;	up=318;	down=103;	loss=0;	lat=65;	ip=192.168.38.110;	proto=TCP;	port=25
+1765089434236	SENSOR,auth_sensor_1,251,1765089434234,anomaly=NONE;	user=developer;	success=true;	method=CERTIFICATE;	src=192.168.1.164;	attempts=1;	session=5266s
+1765089434320	SENSOR,network_sensor_1,312,1765089434318,anomaly=NONE;	pkt=2;	up=108;	down=1692;	loss=2;	lat=29;	ip=192.168.2.43;	proto=UDP;	port=53
+1765089434913	SENSOR,network_sensor_1,313,1765089434911,anomaly=NONE;	pkt=299;	up=244;	down=1479;	loss=0;	lat=12;	ip=192.168.188.56;	proto=TCP;	port=80
+1765089434951	SENSOR,auth_sensor_1,252,1765089434948,anomaly=NONE;	user=developer;	success=true;	method=PASSWORD;	src=192.168.1.195;	attempts=1;	session=2010s
+1765089435474	SENSOR,network_sensor_1,314,1765089435472,anomaly=NONE;	pkt=140;	up=274;	down=65;	loss=1;	lat=41;	ip=192.168.189.165;	proto=TCP;	port=110
+1765089435603	SENSOR,auth_sensor_1,253,1765089435600,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.99;	attempts=2;	session=6166s
+1765089435947	SENSOR,network_sensor_1,315,1765089435945,anomaly=NONE;	pkt=266;	up=227;	down=856;	loss=0;	lat=64;	ip=192.168.115.40;	proto=UDP;	port=123
+1765089436321	SENSOR,auth_sensor_1,254,1765089436319,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.204;	attempts=2;	session=378s
+1765089436430	SENSOR,network_sensor_1,316,1765089436427,anomaly=NONE;	pkt=66;	up=262;	down=1248;	loss=1;	lat=39;	ip=192.168.255.239;	proto=UDP;	port=161
+1765089436945	SENSOR,network_sensor_1,317,1765089436943,anomaly=NONE;	pkt=52;	up=31;	down=315;	loss=1;	lat=13;	ip=192.168.213.211;	proto=UDP;	port=1883
+1765089437095	SENSOR,auth_sensor_1,255,1765089437091,anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.190;	attempts=1;	session=4910s
+1765089437382	SENSOR,network_sensor_1,318,1765089437380,anomaly=NONE;	pkt=131;	up=174;	down=680;	loss=1;	lat=88;	ip=8.8.8.8;	proto=ICMP;	port=0
+1765089437756	SENSOR,auth_sensor_1,256,1765089437754,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.228;	attempts=2;	session=5004s
+1765089437922	SENSOR,network_sensor_1,319,1765089437920,anomaly=NONE;	pkt=79;	up=92;	down=1201;	loss=2;	lat=73;	ip=192.168.118.98;	proto=UDP;	port=53
+1765089438365	SENSOR,network_sensor_1,320,1765089438363,anomaly=NONE;	pkt=228;	up=37;	down=543;	loss=2;	lat=98;	ip=192.168.91.143;	proto=UDP;	port=53
+1765089438422	SENSOR,auth_sensor_1,257,1765089438420,anomaly=NONE;	user=analyst;	success=false;	method=CERTIFICATE;	src=192.168.1.101;	attempts=2;	session=0s
+1765089438852	SENSOR,network_sensor_1,321,1765089438850,anomaly=NONE;	pkt=226;	up=217;	down=930;	loss=2;	lat=10;	ip=192.168.94.54;	proto=TCP;	port=8080
+1765089439207	SENSOR,auth_sensor_1,258,1765089439205,anomaly=NONE;	user=analyst;	success=true;	method=TOKEN;	src=192.168.1.243;	attempts=2;	session=3352s
+1765089439412	SENSOR,network_sensor_1,322,1765089439411,anomaly=NONE;	pkt=118;	up=317;	down=259;	loss=1;	lat=18;	ip=8.8.8.8;	proto=UDP;	port=123
+1765089439935	SENSOR,network_sensor_1,323,1765089439933,anomaly=NONE;	pkt=291;	up=492;	down=1342;	loss=0;	lat=24;	ip=192.168.216.157;	proto=UDP;	port=161
+1765089439980	SENSOR,auth_sensor_1,259,1765089439980,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.76;	attempts=2;	session=4030s
+1765089440344	SENSOR,network_sensor_1,324,1765089440341,anomaly=NONE;	pkt=220;	up=357;	down=546;	loss=0;	lat=5;	ip=192.168.48.25;	proto=TCP;	port=8080
+1765089440637	SENSOR,auth_sensor_1,260,1765089440634,anomaly=NONE;	user=developer;	success=false;	method=MFA;	src=192.168.1.235;	attempts=1;	session=0s
+1765089440907	SENSOR,network_sensor_1,325,1765089440905,anomaly=NONE;	pkt=97;	up=271;	down=126;	loss=2;	lat=11;	ip=192.168.238.213;	proto=UDP;	port=1883
+1765089441242	SENSOR,auth_sensor_1,261,1765089441240,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.47;	attempts=2;	session=3115s
+1765089441333	SENSOR,network_sensor_1,326,1765089441331,anomaly=NONE;	pkt=175;	up=109;	down=256;	loss=1;	lat=62;	ip=192.168.43.14;	proto=TCP;	port=21
+1765089441884	SENSOR,auth_sensor_1,262,1765089441881,anomaly=NONE;	user=operator;	success=true;	method=PASSWORD;	src=192.168.1.220;	attempts=2;	session=4002s
+1765089441914	SENSOR,network_sensor_1,327,1765089441912,anomaly=NONE;	pkt=81;	up=352;	down=514;	loss=0;	lat=81;	ip=8.8.8.8;	proto=TCP;	port=25
+1765089442422	SENSOR,network_sensor_1,328,1765089442420,anomaly=NONE;	pkt=237;	up=230;	down=909;	loss=0;	lat=55;	ip=8.8.8.8;	proto=TCP;	port=22
+1765089442643	SENSOR,auth_sensor_1,263,1765089442640,anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.234;	attempts=1;	session=5590s
+1765089442837	SENSOR,network_sensor_1,329,1765089442835,anomaly=NONE;	pkt=127;	up=42;	down=1739;	loss=1;	lat=13;	ip=192.168.53.96;	proto=UDP;	port=161
+1765089443404	SENSOR,auth_sensor_1,264,1765089443402,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.191;	attempts=1;	session=3698s
+1765089443411	SENSOR,network_sensor_1,330,1765089443408,anomaly=NONE;	pkt=68;	up=101;	down=877;	loss=0;	lat=21;	ip=8.8.8.8;	proto=UDP;	port=161
+1765089444001	SENSOR,network_sensor_1,331,1765089443999,anomaly=NONE;	pkt=109;	up=225;	down=143;	loss=0;	lat=48;	ip=192.168.37.25;	proto=TCP;	port=80
+1765089444146	SENSOR,auth_sensor_1,265,1765089444144,anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.137;	attempts=2;	session=4722s
+1765089444581	SENSOR,network_sensor_1,332,1765089444579,anomaly=NONE;	pkt=121;	up=418;	down=1444;	loss=0;	lat=27;	ip=8.8.8.8;	proto=TCP;	port=22
+1765089444776	SENSOR,auth_sensor_1,266,1765089444774,anomaly=NONE;	user=system;	success=true;	method=PASSWORD;	src=192.168.1.152;	attempts=2;	session=6537s
+1765089445046	SENSOR,network_sensor_1,333,1765089445044,anomaly=NONE;	pkt=147;	up=461;	down=1410;	loss=0;	lat=48;	ip=8.8.8.8;	proto=TCP;	port=21
+1765089445552	SENSOR,auth_sensor_1,267,1765089445550,anomaly=NONE;	user=operator;	success=true;	method=TOKEN;	src=192.168.1.238;	attempts=2;	session=3875s
+1765089445563	SENSOR,network_sensor_1,334,1765089445562,anomaly=NONE;	pkt=219;	up=358;	down=855;	loss=1;	lat=73;	ip=192.168.50.203;	proto=TCP;	port=110
+1765089446070	SENSOR,network_sensor_1,335,1765089446068,anomaly=NONE;	pkt=210;	up=485;	down=1134;	loss=0;	lat=64;	ip=8.8.8.8;	proto=UDP;	port=1883
+1765089446231	SENSOR,auth_sensor_1,268,1765089446229,anomaly=NONE;	user=analyst;	success=true;	method=PASSWORD;	src=192.168.1.230;	attempts=2;	session=6728s
+1765089446501	SENSOR,network_sensor_1,336,1765089446500,anomaly=NONE;	pkt=122;	up=159;	down=154;	loss=2;	lat=17;	ip=192.168.143.12;	proto=TCP;	port=22
+1765089446852	SENSOR,auth_sensor_1,269,1765089446850,anomaly=NONE;	user=system;	success=true;	method=CERTIFICATE;	src=192.168.1.20;	attempts=1;	session=1309s
+1765089447026	SENSOR,network_sensor_1,337,1765089447024,anomaly=NONE;	pkt=200;	up=131;	down=182;	loss=2;	lat=18;	ip=8.8.8.8;	proto=UDP;	port=53
+1765089447577	SENSOR,auth_sensor_1,270,1765089447576,anomaly=NONE;	user=system;	success=true;	method=MFA;	src=192.168.1.133;	attempts=1;	session=5727s
+1765089447579	SENSOR,network_sensor_1,338,1765089447578,anomaly=NONE;	pkt=148;	up=341;	down=1027;	loss=2;	lat=73;	ip=8.8.8.8;	proto=TCP;	port=8080
+1765089448019	SENSOR,network_sensor_1,339,1765089448017,anomaly=NONE;	pkt=201;	up=282;	down=1381;	loss=1;	lat=14;	ip=192.168.0.226;	proto=UDP;	port=1883
+1765089448367	SENSOR,auth_sensor_1,271,1765089448365,anomaly=NONE;	user=admin;	success=true;	method=PASSWORD;	src=192.168.1.16;	attempts=1;	session=2509s
+1765089448479	SENSOR,network_sensor_1,340,1765089448477,anomaly=NONE;	pkt=262;	up=383;	down=1297;	loss=0;	lat=45;	ip=192.168.167.208;	proto=TCP;	port=21
+1765089449038	SENSOR,network_sensor_1,341,1765089449036,anomaly=NONE;	pkt=70;	up=147;	down=1903;	loss=0;	lat=72;	ip=192.168.224.199;	proto=UDP;	port=53
+1765089449107	SENSOR,auth_sensor_1,272,1765089449105,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.175;	attempts=1;	session=1500s
+1765089449519	SENSOR,network_sensor_1,342,1765089449517,anomaly=NONE;	pkt=206;	up=220;	down=95;	loss=2;	lat=52;	ip=192.168.152.32;	proto=TCP;	port=80
+1765089449845	SENSOR,auth_sensor_1,273,1765089449844,anomaly=NONE;	user=guest;	success=true;	method=TOKEN;	src=192.168.1.144;	attempts=1;	session=3522s
+1765089449923	SENSOR,network_sensor_1,343,1765089449921,anomaly=NONE;	pkt=296;	up=64;	down=1645;	loss=2;	lat=33;	ip=192.168.144.211;	proto=UDP;	port=53
+1765089450468	SENSOR,network_sensor_1,344,1765089450466,anomaly=NONE;	pkt=225;	up=271;	down=1602;	loss=0;	lat=73;	ip=192.168.243.12;	proto=TCP;	port=22
+1765089450548	SENSOR,auth_sensor_1,274,1765089450546,anomaly=NONE;	user=analyst;	success=false;	method=PASSWORD;	src=192.168.1.104;	attempts=2;	session=0s
+1765089450965	SENSOR,network_sensor_1,345,1765089450963,anomaly=NONE;	pkt=32;	up=272;	down=1701;	loss=1;	lat=19;	ip=192.168.139.157;	proto=UDP;	port=5683
+1765089451187	SENSOR,auth_sensor_1,275,1765089451185,anomaly=NONE;	user=system;	success=true;	method=TOKEN;	src=192.168.1.78;	attempts=2;	session=3639s
+1765089451411	SENSOR,network_sensor_1,346,1765089451409,anomaly=NONE;	pkt=9;	up=282;	down=1351;	loss=0;	lat=27;	ip=192.168.0.97;	proto=TCP;	port=443
+1765089451799	SENSOR,auth_sensor_1,276,1765089451797,anomaly=NONE;	user=operator;	success=true;	method=MFA;	src=192.168.1.122;	attempts=2;	session=402s
+1765089451988	SENSOR,network_sensor_1,347,1765089451987,anomaly=NONE;	pkt=160;	up=408;	down=1773;	loss=2;	lat=49;	ip=8.8.8.8;	proto=TCP;	port=22
